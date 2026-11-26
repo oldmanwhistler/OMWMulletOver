@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ModMetaData>
-  <name>[OMW] Mull It Over (Mullet Over)</name>
-  <packageId>oldmanwhistler.MullItOver</packageId>
+  <name>[OMW] Mullet Over</name>
+  <packageId>oldmanwhistler.MulletOver</packageId>
   <author>oldmanwhistler</author>
-  <description>Pawns may head to an Ideology Styling Station for a random haircut instead of suffering a mental break.</description>
+  <description>Pawns might head to an Ideology Styling Station for a random haircut instead of suffering a mental break.</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
