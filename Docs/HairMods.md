@@ -16,7 +16,7 @@ These hair mods will add hairs to the default minor, major, and extreme pools.
 
 If you want these hairs to be used by MulletOver you'll have to configure them mod settings.
 
-These are all mods I looked at if they should be considered for MulletOver but they didn't 
+These are all mods I looked when I was researching what to include as defaults. They didn't have anything I would consider a "bad hair cut".
 
 - [AFU Women Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2020779666) - 367k subs
 - [AFU Men Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2072106893) - 344k subs
@@ -34,7 +34,7 @@ These are all mods I looked at if they should be considered for MulletOver but t
 - [Roppoi hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1100547661) - 49k subs
 - [Gloomy Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1870678335) - 44k subs
 - [Croiyaki's Deadlock Hairs](https://steamcommunity.com/sharedfiles/filedetails/?id=3666617471) - 34k subs
-- [Lovely Hair Style](https://steamcommunity.com/sharedfiles/filedetails/?id=1498706339) - 33k subs
+- [Eccentric Extras - Angel Hairs](https://steamcommunity.com/sharedfiles/filedetails/?id=2014890320) - 34k subs- [Lovely Hair Style](https://steamcommunity.com/sharedfiles/filedetails/?id=1498706339) - 33k subs
 - [Rusty's Foliage Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=3646973576) - 32k sybs
 - [Lolidrop's hairshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1444154109) - 25k subs
 - [Chicken Mitchell² - Hairstyles](https://steamcommunity.com/sharedfiles/filedetails/?id=2563508022) - 24k subs
@@ -42,4 +42,6 @@ These are all mods I looked at if they should be considered for MulletOver but t
 - [Fire Emblem Three Houses: Black Eagles Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1962075314) - 25k subs
 - [Fire Emblem Three Houses: Golden Deer Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1965920317) - 21k subs
 - [Fire Emblem Three Houses: Ashen Wolves Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2006654950) - 19k subs
+- [Fire Emblem Three Houses: Blue Lions Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1953455971) - 18k subs
 - [Fire Emblem Three Houses: Misc Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1969256853) - 17k subs
+- [Chicken Mitchell - Hairstyles](https://steamcommunity.com/sharedfiles/filedetails/?id=1541531035) - 18k subs

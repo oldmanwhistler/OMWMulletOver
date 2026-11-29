@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Bang01</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Bang02</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Bang03</defName>
     <intensity>Major</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Bowl</defName>
     <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Bum</defName>
+    <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Chigur</defName>
@@ -21,16 +33,36 @@
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Dj_Oguretz</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Dragon</defName>
     <intensity>Extreme</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Emoboy</defName>
+    <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Gorgon</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_JFMSU</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Krusty</defName>
     <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Lopes</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Monobrow</defName>
+    <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Mull</defName>
@@ -45,12 +77,16 @@
     <intensity>Major</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
+    <defName>ALH_Nagiev</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Nuclear</defName>
     <intensity>Extreme</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_Peasant</defName>
-    <intensity>Major</intensity>
+    <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_PeasantB</defName>
@@ -86,11 +122,19 @@
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="absolute.legends.hair">
     <defName>ALH_prodigy</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
+    <defName>Bowlcut</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
+    <defName>BriefPonytail</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
     <defName>DoubleTuft</defName>
-    <intensity>Minor</intensity>
+    <intensity>Major</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
     <defName>Elder</defName>
@@ -128,9 +172,41 @@
     <defName>Ghoul_Wicked</defName>
     <intensity>Extreme</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
+    <defName>GreasySwoop</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Denial</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Grimy</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Miscreant</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Outcast</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Patchy</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="botchjob.hthair">
+    <defName>HT_Veteran</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.royalty">
+    <defName>Henry</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
     <defName>LargeTuft</defName>
-    <intensity>Minor</intensity>
+    <intensity>Major</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
     <defName>LongMess</defName>
@@ -141,6 +217,10 @@
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
+    <defName>Messy</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
     <defName>Mohawk</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
@@ -148,8 +228,68 @@
     <defName>Parted</defName>
     <intensity>Major</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
+    <defName>PatchyShave</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>RBDHD_Halfdyed</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>RBDHD_Halfdyedmale</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>RBDHD_Halfshavedreads</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>RBDHD_Hangoutmale</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_HD_Hair_Barber</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_HD_Hair_Octopus</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_HD_Hair_Onion</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_HD_Hair_Rough</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_HD_Hair_Weevil</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_Royal_BaroqueHD</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_Royal_KingHD</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="rooboid.hdhair.continued">
+    <defName>Roo_Royal_WavymaleHD</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
     <defName>Rookie</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
+    <defName>RoughShave</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
+    <defName>Savage</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
@@ -160,8 +300,16 @@
     <defName>Shaved</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.anomaly">
+    <defName>ShavedMohawk</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
     <defName>Spikes</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="ludeon.rimworld.royalty">
+    <defName>Stephen</defName>
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
@@ -169,8 +317,76 @@
     <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
+    <defName>Troubadour</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef>
     <defName>Tuft</defName>
     <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Barren</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Bereaved</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Dapp</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_DoubleHawk</defName>
+    <intensity>Major</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Dusk</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Farmboy</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_General</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_HalfShaved</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Monk</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Mortimer</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Pearson</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Sad</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Sanchez</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_TuftHawk</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Unkept</defName>
+    <intensity>Minor</intensity>
+  </OMWMulletOver.OMW_MulletOverDef>
+  <OMWMulletOver.OMW_MulletOverDef MayRequire="vanillaexpanded.vhe">
+    <defName>VHE_Widow</defName>
+    <intensity>Minor</intensity>
   </OMWMulletOver.OMW_MulletOverDef>
   <OMWMulletOver.OMW_MulletOverDef>
     <defName>Warden</defName>
