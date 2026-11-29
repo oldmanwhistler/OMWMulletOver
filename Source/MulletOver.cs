@@ -29,6 +29,22 @@ namespace OMWMulletOver
     {
     }
 
+    public class OMW_MulletOverStylingStationDef : Def
+    {
+        public ThingDef thingDef;
+
+        public override IEnumerable<string> ConfigErrors()
+        {
+            foreach (string error in base.ConfigErrors()) yield return error;
+            if (thingDef == null)
+                yield return "thingDef is null";
+            else if (thingDef.category != ThingCategory.Building || thingDef.building == null)
+                yield return "thingDef must be a building";
+            else if (!thingDef.hasInteractionCell)
+                yield return "thingDef must define an interaction cell";
+        }
+    }
+
     internal sealed class MulletOverTraitSnapshot
     {
         public TraitDef def;
@@ -119,11 +135,31 @@ namespace OMWMulletOver
 
     public class OMWMulletOverMod : Mod
     {
+        private readonly struct HairPermutationPreview
+        {
+            public readonly HairDef Hair;
+            public readonly Color Color;
+
+            public HairPermutationPreview(HairDef hair, Color color)
+            {
+                Hair = hair;
+                Color = color;
+            }
+        }
+
         public static MulletOverSettings Settings;
         private int selectedTab;
         private Vector2 scroll;
         private Vector2 hairarchyScroll;
         private Vector2 hairColorScroll;
+        private MulletOverIntensity? hairarchyIntensityFilter;
+        private ModContentPack? hairarchyModFilter;
+        private ModContentPack? hairTriggerModFilter;
+        private string hairTriggerScrollToDefName;
+        private MulletOverIntensity? permutationIntensityFilter;
+        private Vector2 permutationScroll;
+        private List<HairPermutationPreview> permutationPreviews = new List<HairPermutationPreview>();
+        private string permutationStatusKey = "OMW_MulletOver_PermutationPrompt";
 
         public OMWMulletOverMod(ModContentPack content) : base(content)
         {
@@ -158,12 +194,14 @@ namespace OMWMulletOver
             if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 42f, tabRect.width, 36f), "OMW_MulletOver_HairStyles".Translate())) selectedTab = 1;
             if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 84f, tabRect.width, 36f), "OMW_MulletOver_Hairarchy".Translate())) selectedTab = 2;
             if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 126f, tabRect.width, 36f), "OMW_MulletOver_DyeHard".Translate())) selectedTab = 3;
-            if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 168f, tabRect.width, 36f), "OMW_MulletOver_Debug".Translate())) selectedTab = 4;
+            if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 168f, tabRect.width, 36f), "OMW_MulletOver_PermUtation".Translate())) selectedTab = 4;
+            if (Widgets.ButtonText(new Rect(tabRect.x, tabRect.y + 210f, tabRect.width, 36f), "OMW_MulletOver_Debug".Translate())) selectedTab = 5;
             Rect content = new Rect(inRect.x + 165f, inRect.y, inRect.width - 165f, inRect.height);
             if (selectedTab == 0) DrawBreakSettings(content);
             else if (selectedTab == 1) DrawHairSettings(content);
             else if (selectedTab == 2) DrawHairarchy(content);
             else if (selectedTab == 3) DrawDyeHard(content);
+            else if (selectedTab == 4) DrawPermUtation(content);
             else DrawDebugSettings(content);
         }
 
@@ -204,9 +242,38 @@ namespace OMWMulletOver
 
         private void DrawHairSettings(Rect rect)
         {
-            var defs = DefDatabase<HairDef>.AllDefsListForReading.OrderBy(h => h.StyleItemCategory.LabelCap.ToString()).ThenBy(h => h.defName).ToList();
-            Rect scrollRect = rect;
-            scrollRect.yMax -= 42f;
+            string selectedMod = hairTriggerModFilter?.Name ?? "OMW_MulletOver_AllMods".Translate();
+            if (Widgets.ButtonText(new Rect(rect.x, rect.y, Mathf.Min(260f, rect.width), 32f), selectedMod))
+            {
+                List<ModContentPack> hairMods = DefDatabase<HairDef>.AllDefsListForReading
+                    .Select(h => h.modContentPack)
+                    .OfType<ModContentPack>()
+                    .Distinct()
+                    .OrderBy(mod => mod.Name, StringComparer.OrdinalIgnoreCase)
+                    .ThenBy(mod => mod.PackageId, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+                List<FloatMenuOption> options = new List<FloatMenuOption>
+                {
+                    new FloatMenuOption("OMW_MulletOver_AllMods".Translate(), () => { hairTriggerModFilter = null; scroll = Vector2.zero; })
+                };
+                foreach (ModContentPack mod in hairMods)
+                {
+                    ModContentPack capturedMod = mod;
+                    options.Add(new FloatMenuOption(mod.Name, () => { hairTriggerModFilter = capturedMod; scroll = Vector2.zero; }));
+                }
+                Find.WindowStack.Add(new FloatMenu(options));
+            }
+
+            var defs = DefDatabase<HairDef>.AllDefsListForReading
+                .Where(h => hairTriggerModFilter == null || h.modContentPack == hairTriggerModFilter)
+                .OrderBy(h => h.StyleItemCategory.LabelCap.ToString()).ThenBy(h => h.defName).ToList();
+            Rect bodyRect = rect;
+            bodyRect.yMin += 38f;
+            bodyRect.yMax -= 42f;
+            float zoomWidth = Mathf.Min(220f, rect.width * 0.32f);
+            Rect scrollRect = bodyRect;
+            scrollRect.width -= zoomWidth + 8f;
+            Rect zoomRect = new Rect(scrollRect.xMax + 8f, bodyRect.y, zoomWidth, bodyRect.height);
             Rect view = new Rect(0f, 0f, scrollRect.width - 16f, Mathf.Max(scrollRect.height * 5f, defs.Count * 42f + 200f));
             HairDef hoveredHair = null;
             Widgets.BeginScrollView(scrollRect, ref scroll, view);
@@ -225,9 +292,15 @@ namespace OMWMulletOver
                     {
                         Rect row = listing.GetRect(42f);
                         if (Mouse.IsOver(row)) hoveredHair = hair;
-                        Widgets.DefIcon(new Rect(row.x, row.y, 38f, 38f), hair);
-                        Widgets.Label(new Rect(row.x + 46f, row.y, row.width * 0.55f, 38f), hair.LabelCap);
+                        if (hairTriggerScrollToDefName == hair.defName)
+                        {
+                            scroll.y = Mathf.Max(0f, row.y - 60f);
+                            hairTriggerScrollToDefName = null;
+                        }
                         Rect button = new Rect(row.xMax - 112f, row.y + 4f, 108f, 30f);
+                        DrawHairDirectionPreviews(new Rect(row.x, row.y, 120f, 38f), hair, grid: false);
+                        float labelWidth = Mathf.Max(0f, button.xMin - row.x - 132f);
+                        Widgets.Label(new Rect(row.x + 132f, row.y, labelWidth, 38f), hair.LabelCap);
                         MulletOverIntensity current = Settings.IntensityFor(hair);
                         if (Widgets.ButtonText(button, IntensityLabel(current)))
                         {
@@ -245,18 +318,50 @@ namespace OMWMulletOver
             }
             listing.End();
             Widgets.EndScrollView();
-            if (hoveredHair != null && Event.current != null)
+            if (hoveredHair != null)
             {
-                Vector2 mouse = Event.current.mousePosition;
-                Rect preview = new Rect(Mathf.Clamp(mouse.x + 18f, rect.x, Mathf.Max(rect.x, rect.xMax - 384f)), Mathf.Clamp(mouse.y + 18f, rect.y, rect.yMax - 264f), 256f, 256f);
-                Widgets.DrawMenuSection(preview);
-                Widgets.DefIcon(preview.ContractedBy(8f), hoveredHair);
+                DrawHairStyleHoverPreview(zoomRect, hoveredHair);
             }
             float footerWidth = (rect.width - 8f) / 2f;
             if (Widgets.ButtonText(new Rect(rect.x, rect.yMax - 36f, footerWidth, 34f), "OMW_MulletOver_Reset".Translate()))
                 Settings.ResetHairSettingsToDefaults();
             if (Widgets.ButtonText(new Rect(rect.x + footerWidth + 8f, rect.yMax - 36f, footerWidth, 34f), "OMW_MulletOver_ExportXml".Translate()))
                 ExportHairStylesToXml();
+        }
+
+        private static void DrawHairDirectionPreviews(Rect bounds, HairDef hair, bool grid)
+        {
+            Graphic_Multi graphic = hair.noGraphic ? null : hair.GraphicFor(null, Color.white) as Graphic_Multi;
+            List<Texture2D> textures = new List<Texture2D>();
+            Texture2D south = graphic?.MatSouth?.mainTexture as Texture2D;
+            Texture2D east = graphic?.MatEast?.mainTexture as Texture2D;
+            Texture2D north = graphic?.MatNorth?.mainTexture as Texture2D;
+            if (south != null) textures.Add(south);
+            if (east != null) textures.Add(east);
+            if (north != null) textures.Add(north);
+            if (graphic != null && !graphic.WestFlipped && graphic.MatWest.mainTexture != graphic.MatNorth.mainTexture
+                && graphic.MatWest.mainTexture is Texture2D west)
+                textures.Add(west);
+
+            if (textures.Count == 0) return;
+            const float gap = 4f;
+            int columns = grid ? 2 : textures.Count;
+            int rows = grid ? 2 : 1;
+            float cellWidth = (bounds.width - gap * (columns - 1)) / columns;
+            float cellHeight = (bounds.height - gap * (rows - 1)) / rows;
+            Color oldColor = GUI.color;
+            GUI.color = new Color(0.35f, 0.35f, 0.35f, 1f);
+            for (int i = 0; i < textures.Count; i++)
+            {
+                int column = grid ? i % 2 : i;
+                int row = grid ? i / 2 : 0;
+                Rect imageRect = new Rect(bounds.x + column * (cellWidth + gap), bounds.y + row * (cellHeight + gap), cellWidth, cellHeight);
+                if (i == 3)
+                    GUI.DrawTextureWithTexCoords(imageRect, textures[i], new Rect(1f, 0f, -1f, 1f), true);
+                else
+                    GUI.DrawTexture(imageRect, textures[i], ScaleMode.ScaleToFit, true);
+            }
+            GUI.color = oldColor;
         }
 
         private static void ExportHairStylesToXml()
@@ -297,18 +402,65 @@ namespace OMWMulletOver
             const float columnGap = 12f;
             const float rowHeight = 156f;
             const int columns = 4;
-            MulletOverIntensity[] tiers = { MulletOverIntensity.Minor, MulletOverIntensity.Major, MulletOverIntensity.Extreme };
-            var byTier = tiers.ToDictionary(t => t, t => DefDatabase<HairDef>.AllDefsListForReading
-                .Where(h => !h.noGraphic && Settings.IntensityFor(h) == t)
+            MulletOverIntensity[] allTiers = { MulletOverIntensity.Minor, MulletOverIntensity.Major, MulletOverIntensity.Extreme };
+            float filterGap = 12f;
+            float filterWidth = (rect.width - filterGap) * 0.5f;
+            Widgets.Label(new Rect(rect.x, rect.y, filterWidth, 20f), "OMW_MulletOver_IntensityFilter".Translate());
+            Widgets.Label(new Rect(rect.x + filterWidth + filterGap, rect.y, filterWidth, 20f), "OMW_MulletOver_ModsFilter".Translate());
+            string intensityText = hairarchyIntensityFilter.HasValue ? IntensityLabel(hairarchyIntensityFilter.Value) : "OMW_MulletOver_All".Translate();
+            if (Widgets.ButtonText(new Rect(rect.x, rect.y + 22f, filterWidth, 32f), intensityText))
+            {
+                List<FloatMenuOption> options = new List<FloatMenuOption>
+                {
+                    new FloatMenuOption("OMW_MulletOver_All".Translate(), () => { hairarchyIntensityFilter = null; hairarchyScroll = Vector2.zero; })
+                };
+                foreach (MulletOverIntensity tier in allTiers)
+                {
+                    MulletOverIntensity capturedTier = tier;
+                    options.Add(new FloatMenuOption(IntensityLabel(tier), () => { hairarchyIntensityFilter = capturedTier; hairarchyScroll = Vector2.zero; }));
+                }
+                Find.WindowStack.Add(new FloatMenu(options));
+            }
+
+            List<ModContentPack> hairMods = DefDatabase<HairDef>.AllDefsListForReading
+                .Select(h => h.modContentPack)
+                .OfType<ModContentPack>()
+                .Distinct()
+                .OrderBy(mod => mod.Name, StringComparer.OrdinalIgnoreCase)
+                .ThenBy(mod => mod.PackageId, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+            string modText = hairarchyModFilter?.Name ?? "OMW_MulletOver_AllMods".Translate();
+            if (Widgets.ButtonText(new Rect(rect.x + filterWidth + filterGap, rect.y + 22f, filterWidth, 32f), modText))
+            {
+                List<FloatMenuOption> options = new List<FloatMenuOption>
+                {
+                    new FloatMenuOption("OMW_MulletOver_AllMods".Translate(), () => { hairarchyModFilter = null; hairarchyScroll = Vector2.zero; })
+                };
+                foreach (ModContentPack mod in hairMods)
+                {
+                    ModContentPack capturedMod = mod;
+                    options.Add(new FloatMenuOption(mod.Name, () => { hairarchyModFilter = capturedMod; hairarchyScroll = Vector2.zero; }));
+                }
+                Find.WindowStack.Add(new FloatMenu(options));
+            }
+
+            MulletOverIntensity[] visibleTiers = hairarchyIntensityFilter.HasValue
+                ? new[] { hairarchyIntensityFilter.Value }
+                : allTiers;
+            Dictionary<MulletOverIntensity, List<HairDef>> byTier = visibleTiers.ToDictionary(tier => tier, tier => DefDatabase<HairDef>.AllDefsListForReading
+                .Where(h => !h.noGraphic && Settings.IntensityFor(h) == tier && (hairarchyModFilter == null || h.modContentPack == hairarchyModFilter))
                 .OrderBy(h => h.LabelCap.ToString(), StringComparer.OrdinalIgnoreCase)
                 .ThenBy(h => h.defName, StringComparer.OrdinalIgnoreCase).ToList());
             int totalRows = byTier.Values.Sum(list => (list.Count + columns - 1) / columns);
-            float viewWidth = Mathf.Max(rect.width - 16f, columns * imageSize + (columns - 1) * columnGap);
-            float viewHeight = Mathf.Max(rect.height, 100f + tiers.Length * 44f + totalRows * rowHeight);
+            Rect scrollRect = new Rect(rect.x, rect.y + 62f, rect.width, rect.height - 62f);
+            float viewWidth = Mathf.Max(scrollRect.width - 16f, columns * imageSize + (columns - 1) * columnGap);
+            float viewHeight = Mathf.Max(scrollRect.height, 100f + visibleTiers.Length * 44f + totalRows * rowHeight);
             Rect viewRect = new Rect(0f, 0f, viewWidth, viewHeight);
-            Widgets.BeginScrollView(rect, ref hairarchyScroll, viewRect);
+            HairDef hoveredHair = null;
+            int hoveredColumn = 0;
+            Widgets.BeginScrollView(scrollRect, ref hairarchyScroll, viewRect);
             float y = 0f;
-            foreach (MulletOverIntensity tier in tiers)
+            foreach (MulletOverIntensity tier in visibleTiers)
             {
                 Widgets.Label(new Rect(0f, y, viewWidth, 30f), IntensityLabel(tier));
                 y += 34f;
@@ -319,7 +471,21 @@ namespace OMWMulletOver
                     int row = i / columns;
                     float x = col * (imageSize + columnGap);
                     float itemY = y + row * rowHeight;
-                    Widgets.DefIcon(new Rect(x, itemY, imageSize, imageSize), styles[i]);
+                    Rect tileRect = new Rect(x, itemY, imageSize, imageSize + 24f);
+                    if (Mouse.IsOver(tileRect))
+                    {
+                        hoveredHair = styles[i];
+                        hoveredColumn = col;
+                    }
+                    Rect textureRect = new Rect(x, itemY, imageSize, imageSize);
+                    Widgets.DefIcon(textureRect, styles[i]);
+                    if (Widgets.ButtonInvisible(textureRect))
+                    {
+                        selectedTab = 1;
+                        hairTriggerModFilter = styles[i].modContentPack;
+                        hairTriggerScrollToDefName = styles[i].defName;
+                        scroll = Vector2.zero;
+                    }
                     Text.Anchor = TextAnchor.MiddleCenter;
                     Widgets.Label(new Rect(x, itemY + imageSize, imageSize, 24f), styles[i].LabelCap);
                     Text.Anchor = TextAnchor.UpperLeft;
@@ -327,6 +493,41 @@ namespace OMWMulletOver
                 y += ((styles.Count + columns - 1) / columns) * rowHeight + 12f;
             }
             Widgets.EndScrollView();
+            if (hoveredHair != null)
+            {
+                float previewWidth = Mathf.Min(220f, rect.width);
+                float previewHeight = Mathf.Min(280f, Mathf.Max(0f, rect.height - 62f));
+                float previewX = hoveredColumn < columns / 2 ? rect.xMax - previewWidth : rect.x;
+                Rect previewRect = new Rect(previewX, rect.y + 62f, previewWidth, previewHeight);
+                DrawHairStyleHoverPreview(previewRect, hoveredHair);
+            }
+        }
+
+        private void DrawHairStyleHoverPreview(Rect previewRect, HairDef hair)
+        {
+            Widgets.DrawMenuSection(previewRect);
+            float labelX = previewRect.x + 10f;
+            float labelY = previewRect.y + 4f;
+            string[] hierarchyLines =
+            {
+                "- " + hair.StyleItemCategory.LabelCap,
+                "- " + (hair.modContentPack?.Name ?? "OMW_MulletOver_UnknownMod".Translate()),
+                "- " + hair.LabelCap
+            };
+            for (int i = 0; i < hierarchyLines.Length; i++)
+            {
+                float indent = i * 14f;
+                float labelWidth = previewRect.width - 20f - indent;
+                float labelHeight = Mathf.Max(22f, Text.CalcHeight(hierarchyLines[i], labelWidth));
+                Widgets.Label(new Rect(labelX + indent, labelY, labelWidth, labelHeight), hierarchyLines[i]);
+                labelY += labelHeight;
+            }
+            float imageSize = Mathf.Min(previewRect.width - 20f, previewRect.yMax - labelY - 10f);
+            if (imageSize > 0f)
+            {
+                Rect imageArea = new Rect(previewRect.center.x - imageSize * 0.5f, labelY + 4f, imageSize, imageSize);
+                DrawHairDirectionPreviews(imageArea, hair, grid: true);
+            }
         }
 
         private void DrawDyeHard(Rect rect)
@@ -369,6 +570,108 @@ namespace OMWMulletOver
                 Settings.ResetHairColorsToDefaults();
             if (Widgets.ButtonText(new Rect(rect.x + footerWidth + 8f, rect.yMax - 36f, footerWidth, 34f), "OMW_MulletOver_ExportToDef".Translate()))
                 ExportHairColorDefs();
+        }
+
+        private void DrawPermUtation(Rect rect)
+        {
+            const int columns = 4;
+            const int rows = 6;
+            const int previewCount = columns * rows;
+            const float tileWidth = 136f;
+            const float tileHeight = 122f;
+            const float gap = 10f;
+            float filterWidth = Mathf.Min(220f, rect.width * 0.4f);
+            Widgets.Label(new Rect(rect.x, rect.y, filterWidth, 20f), "OMW_MulletOver_IntensityFilter".Translate());
+            string intensityText = permutationIntensityFilter.HasValue ? IntensityLabel(permutationIntensityFilter.Value) : "OMW_MulletOver_All".Translate();
+            if (Widgets.ButtonText(new Rect(rect.x, rect.y + 22f, filterWidth, 32f), intensityText))
+            {
+                List<FloatMenuOption> options = new List<FloatMenuOption>
+                {
+                    new FloatMenuOption("OMW_MulletOver_All".Translate(), () =>
+                    {
+                        permutationIntensityFilter = null;
+                        permutationPreviews.Clear();
+                        permutationStatusKey = "OMW_MulletOver_PermutationPrompt";
+                        permutationScroll = Vector2.zero;
+                    })
+                };
+                foreach (MulletOverIntensity tier in new[] { MulletOverIntensity.Minor, MulletOverIntensity.Major, MulletOverIntensity.Extreme })
+                {
+                    MulletOverIntensity capturedTier = tier;
+                    options.Add(new FloatMenuOption(IntensityLabel(tier), () =>
+                    {
+                        permutationIntensityFilter = capturedTier;
+                        permutationPreviews.Clear();
+                        permutationStatusKey = "OMW_MulletOver_PermutationPrompt";
+                        permutationScroll = Vector2.zero;
+                    }));
+                }
+                Find.WindowStack.Add(new FloatMenu(options));
+            }
+            if (Widgets.ButtonText(new Rect(rect.x + filterWidth + 12f, rect.y + 22f, 150f, 32f), "OMW_MulletOver_Randomize".Translate()))
+            {
+                List<HairDef> hairStyles = DefDatabase<HairDef>.AllDefsListForReading
+                    .Where(h => !h.noGraphic && (permutationIntensityFilter.HasValue
+                        ? Settings.IntensityFor(h) == permutationIntensityFilter.Value
+                        : Settings.IntensityFor(h) != MulletOverIntensity.Off))
+                    .ToList();
+                List<ColorDef> colors = Settings.HairColorsAvailableAtStylingStations();
+                permutationPreviews.Clear();
+                permutationScroll = Vector2.zero;
+                if (hairStyles.Count == 0)
+                {
+                    permutationStatusKey = "OMW_MulletOver_PermutationNoStyles";
+                }
+                else if (colors.Count == 0)
+                {
+                    permutationStatusKey = "OMW_MulletOver_PermutationNoColors";
+                }
+                else
+                {
+                    permutationStatusKey = "OMW_MulletOver_PermutationPrompt";
+                    for (int i = 0; i < previewCount; i++)
+                    {
+                        HairDef hair = hairStyles[Rand.Range(0, hairStyles.Count)];
+                        ColorDef color = colors[Rand.Range(0, colors.Count)];
+                        permutationPreviews.Add(new HairPermutationPreview(hair, color.color));
+                    }
+                }
+            }
+
+            Rect scrollRect = new Rect(rect.x, rect.y + 62f, rect.width, rect.height - 62f);
+            float viewWidth = Mathf.Max(scrollRect.width - 16f, columns * tileWidth + (columns - 1) * gap);
+            float viewHeight = Mathf.Max(scrollRect.height, rows * (tileHeight + gap) + 8f);
+            Rect viewRect = new Rect(0f, 0f, viewWidth, viewHeight);
+            Widgets.BeginScrollView(scrollRect, ref permutationScroll, viewRect);
+            if (permutationPreviews.Count == 0)
+            {
+                Widgets.Label(new Rect(8f, 8f, viewWidth - 16f, 30f), permutationStatusKey.Translate());
+            }
+            else
+            {
+                for (int i = 0; i < permutationPreviews.Count; i++)
+                {
+                    HairPermutationPreview preview = permutationPreviews[i];
+                    int column = i % columns;
+                    int row = i / columns;
+                    Rect card = new Rect(column * (tileWidth + gap), row * (tileHeight + gap), tileWidth, tileHeight);
+                    Rect imageRect = new Rect(card.x + 8f, card.y + 6f, card.width - 16f, 88f);
+                    Widgets.DrawMenuSection(card);
+                    Graphic_Multi graphic = preview.Hair.GraphicFor(null, Color.white) as Graphic_Multi;
+                    Texture2D texture = graphic?.MatSouth?.mainTexture as Texture2D;
+                    if (texture != null)
+                    {
+                        Color oldColor = GUI.color;
+                        GUI.color = preview.Color;
+                        GUI.DrawTexture(imageRect, texture, ScaleMode.ScaleToFit, true);
+                        GUI.color = oldColor;
+                    }
+                    Text.Anchor = TextAnchor.MiddleCenter;
+                    Widgets.Label(new Rect(card.x + 4f, card.y + 96f, card.width - 8f, 22f), preview.Hair.LabelCap);
+                    Text.Anchor = TextAnchor.UpperLeft;
+                }
+            }
+            Widgets.EndScrollView();
         }
 
         private static void ExportHairColorDefs()
@@ -482,11 +785,33 @@ namespace OMWMulletOver
 
     public static class MulletOverLogic
     {
+        public static List<ThingDef> SupportedStylingStationDefs()
+        {
+            List<ThingDef> defs = DefDatabase<OMW_MulletOverStylingStationDef>.AllDefsListForReading
+                .Where(def => def.thingDef != null && def.thingDef.category == ThingCategory.Building && def.thingDef.hasInteractionCell)
+                .Select(def => def.thingDef)
+                .Distinct()
+                .ToList();
+            if (!defs.Contains(ThingDefOf.StylingStation)) defs.Insert(0, ThingDefOf.StylingStation);
+            return defs;
+        }
+
+        private static List<Building> StylingStationsOn(Map map)
+        {
+            List<Building> stations = new List<Building>();
+            foreach (ThingDef def in SupportedStylingStationDefs())
+            {
+                List<Building> found = map.listerBuildings.AllBuildingsColonistOfDef(def);
+                if (!found.NullOrEmpty()) stations.AddRange(found);
+            }
+            return stations;
+        }
+
         public static bool TryReplaceBreak(Pawn pawn, MentalBreakDef breakDef)
         {
             if (pawn?.Map == null || breakDef == null || !ModsConfig.IdeologyActive || OMWMulletOverMod.Settings == null) return false;
             float chance = OMWMulletOverMod.Settings.ChanceFor(breakDef);
-            List<Building> stations = pawn.Map.listerBuildings.AllBuildingsColonistOfDef(ThingDefOf.StylingStation);
+            List<Building> stations = StylingStationsOn(pawn.Map);
             if (stations.NullOrEmpty())
             {
                 LogCheck(pawn, breakDef, chance, false, "no styling station on this map");
@@ -509,7 +834,7 @@ namespace OMWMulletOver
         public static bool TryBeginHaircut(Pawn pawn, MulletOverIntensity intensity)
         {
             if (pawn?.Map == null || !ModsConfig.IdeologyActive) return false;
-            List<Building> stations = pawn.Map.listerBuildings.AllBuildingsColonistOfDef(ThingDefOf.StylingStation);
+            List<Building> stations = StylingStationsOn(pawn.Map);
             if (!TryBeginHaircut(pawn, intensity, stations, out string reason))
             {
                 Messages.Message("OMW_MulletOver_DebugFailed".Translate(reason), pawn, MessageTypeDefOf.RejectInput, historical: false);
@@ -521,14 +846,14 @@ namespace OMWMulletOver
 
         private static bool TryBeginHaircut(Pawn pawn, MulletOverIntensity intensity, List<Building> stations, out string reason)
         {
-            reason = "no styling station available";
+            reason = "OMW_MulletOver_DebugReasonNoStylingStation".Translate().ToString();
             if (stations.NullOrEmpty()) return false;
             Thing station = GenClosest.ClosestThing_Global_Reachable(pawn.Position, pawn.Map, stations,
                 PathEndMode.InteractionCell, TraverseParms.For(pawn), 9999f,
                 t => !t.IsForbidden(pawn) && pawn.CanReserve(t));
             if (station == null)
             {
-                reason = "no reachable, reservable styling station";
+                reason = "OMW_MulletOver_DebugReasonNoReachableStation".Translate().ToString();
                 return false;
             }
 
@@ -543,21 +868,21 @@ namespace OMWMulletOver
             }
             else if (!eligible.TryRandomElement(out selectedHair))
             {
-                reason = "no eligible hairstyle could be selected";
+                reason = "OMW_MulletOver_DebugReasonNoEligibleHair".Translate().ToString();
                 return false;
             }
 
             Job job = JobMaker.MakeJob(MulletOverJobDefOf.Mullet_Over, station);
             if (!pawn.jobs.TryTakeOrderedJob(job, JobTag.Misc))
             {
-                reason = "the haircut job could not be started";
+                reason = "OMW_MulletOver_DebugReasonJobFailed".Translate().ToString();
                 return false;
             }
             if (!pawn.mindState.mentalStateHandler.TryStartMentalState(MulletOverDefOf.Mullet_Over,
                 "OMW_MulletOver_Reason".Translate(), forced: false, forceWake: false, causedByMood: true))
             {
                 pawn.jobs.EndCurrentJob(JobCondition.InterruptForced, startNewJob: false);
-                reason = "Mullet Over mental state could not be started";
+                reason = "OMW_MulletOver_DebugReasonStateFailed".Translate().ToString();
                 return false;
             }
             if (pawn.MentalState is MentalState_MulletOver mulletState) mulletState.selectedHair = selectedHair;

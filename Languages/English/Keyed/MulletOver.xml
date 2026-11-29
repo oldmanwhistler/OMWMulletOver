@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <OMW_MulletOver_SettingsCategory>[OMW] Mull It Over</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_SettingsCategory>[OMW] Mullet Over (Mull It Over)</OMW_MulletOver_SettingsCategory>
   <OMW_MulletOver_MentalBreaks>Mental breaks</OMW_MulletOver_MentalBreaks>
   <OMW_MulletOver_HairStyles>Hair Trigger</OMW_MulletOver_HairStyles>
   <OMW_MulletOver_Hairarchy>Hairarchy</OMW_MulletOver_Hairarchy>
   <OMW_MulletOver_DyeHard>Dye Hard</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>Debug</OMW_MulletOver_Debug>
-  <OMW_MulletOver_ChanceDescription>The chance that a specific mental break will trigger a haircut instead. The chance is checked only when the actual mental break is about to start, and only when a styling station is available on map. If the roll fails, or no suitable station is available, the normal mental break proceeds. Configure hair styles to be part of the mullet pool for each mental break intensity.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_ChanceDescription>The chance that a specific mental break will trigger a haircut instead. The chance is checked only when the actual mental break is about to start, and only when a styling station (or equivalent) is available on map. If the roll fails, or no suitable station is available, the normal mental break proceeds. Configure hair styles to be part of the mullet pool for each mental break intensity.</OMW_MulletOver_ChanceDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>Load a colony and select a map to show breaks that pass BreakCanOccur on a generated adult colonist.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>Reset to defaults</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>Export to XML</OMW_MulletOver_ExportXml>
@@ -22,10 +22,32 @@
   <OMW_MulletOver_DebugFailed>Could not start the haircut: {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>This debug action requires a loaded map.</OMW_MulletOver_DebugSetupNoMap>
   <OMW_MulletOver_DebugSetupNoEligibleBreaks>No MentalBreakDef passed BreakCanOccur on the baseline generated adult colonist.</OMW_MulletOver_DebugSetupNoEligibleBreaks>
-  <OMW_MulletOver_DebugSetupNoStations>Not enough clear space near the clicked cell to place one styling station per eligible mental break.</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoStations>Not enough clear space near the clicked cell to place one supported styling station or barber table per eligible mental break.</OMW_MulletOver_DebugSetupNoStations>
   <OMW_MulletOver_DebugSetupNoDyeCells>Could not find three clear nearby cells for full dye stacks.</OMW_MulletOver_DebugSetupNoDyeCells>
   <OMW_MulletOver_DebugSetupFailed>Could not generate the debug test colonists. See Player.log for details.</OMW_MulletOver_DebugSetupFailed>
   <OMW_MulletOver_DebugSetupSuccess>Spawned {0} test colonists. Their named mental breaks will be attempted in 5 seconds.</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - Spawn pawns on the edge of breaking down</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver Minor</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver Major</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver Extreme</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>No styling station or supported furniture alternative is available.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>No reachable, reservable styling station or supported furniture alternative is available.</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>No eligible hairstyle could be selected.</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>The haircut job could not be started.</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>The Mullet Over mental state could not be started.</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>No free player colonists are present on this map.</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>Could not find a clear square area large enough to line up the colonists.</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>Arranged {0} colonists alphabetically for a mug shot. They will hold position for 30 seconds.</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>Intensity</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>Mods</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>All</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>All Mods</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>Unknown mod</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>Perm-utation</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>Randomize</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>Press Randomize to preview dyed hairstyles.</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>No hairstyles match this intensity. Configure styles in Hair Trigger first.</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>No enabled dye colors are available. Enable colors in Dye Hard first.</OMW_MulletOver_PermutationNoColors>
   <OMW_MulletOver_StateInspect>{PAWN} is mulling over a new hairstyle.</OMW_MulletOver_StateInspect>
   <OMW_MulletOver_Reason>They decided to mull over a new hairstyle instead.</OMW_MulletOver_Reason>
   <OMW_MulletOver_Off>Off</OMW_MulletOver_Off>
