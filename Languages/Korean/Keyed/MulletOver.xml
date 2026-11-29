@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] 멀릿 오버 (곰곰이 생각해 보기)</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>정신적 붕괴</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>헤어 트리거</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>헤어 계층</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>염색은 끝까지</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>디버그</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>특정 정신적 붕괴가 대신 이발로 이어질 확률입니다. 실제 정신적 붕괴가 시작되기 직전이며 지도에 스타일링 스테이션(또는 이에 준하는 시설)이 있을 때만 확률을 판정합니다. 판정에 실패하거나 적절한 시설이 없으면 일반적인 정신적 붕괴가 진행됩니다. 각 정신적 붕괴 강도별 멀릿 풀에 포함할 헤어스타일을 설정하세요.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>정착지를 불러오고 지도를 선택하면, 생성된 성인 정착민을 대상으로 BreakCanOccur를 통과하는 붕괴를 표시합니다.</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>기본값으로 초기화</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>XML로 내보내기</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>기본 헤어스타일을 {0}(으)로 내보냈습니다</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>기본 헤어스타일을 내보내지 못했습니다: {0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>Def로 내보내기</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>비활성화된 머리색을 {0}(으)로 내보냈습니다</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>비활성화된 머리색을 내보내지 못했습니다: {0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>비활성화됨</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>디버그 로그 활성화</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>각 Mullet Over 판정, 설정된 확률, 결과 및 사유를 기록합니다.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN}이(가) 이발하러 갑니다.</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>이발을 시작하지 못했습니다: {0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>이 디버그 작업에는 불러온 지도가 필요합니다.</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>기준으로 생성된 성인 정착민에게서 BreakCanOccur를 통과한 MentalBreakDef가 없습니다.</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>클릭한 칸 근처에 적격 정신적 붕괴마다 지원되는 스타일링 스테이션이나 이발 의자 하나씩을 놓을 만큼 빈 공간이 없습니다.</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>염색약을 가득 쌓아 둘 수 있는 근처의 빈 칸 세 곳을 찾지 못했습니다.</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>디버그 테스트 정착민을 생성하지 못했습니다. 자세한 내용은 Player.log를 확인하세요.</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>테스트 정착민 {0}명을 생성했습니다. 5초 후 지정된 정신적 붕괴를 시도합니다.</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - 정신적 붕괴 직전의 폰 생성</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver 경미</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver 심각</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver 극심</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>사용 가능한 스타일링 스테이션이나 지원되는 대체 가구가 없습니다.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>도달할 수 있고 예약 가능한 스타일링 스테이션이나 지원되는 대체 가구가 없습니다.</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>선택할 수 있는 헤어스타일이 없습니다.</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>이발 작업을 시작하지 못했습니다.</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>Mullet Over 정신 상태를 시작하지 못했습니다.</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>이 지도에 대기 중인 플레이어 정착민이 없습니다.</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>정착민을 줄 세우기에 충분한 크기의 빈 정사각형 공간을 찾지 못했습니다.</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>정착민 {0}명을 머그샷 촬영을 위해 알파벳순으로 배치했습니다. 30초 동안 자리를 지킵니다.</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>강도</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>모드</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>전체</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>모든 모드</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>알 수 없는 모드</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>순열</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>무작위화</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>염색한 헤어스타일을 미리 보려면 ‘무작위화’를 누르세요.</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>이 강도에 맞는 헤어스타일이 없습니다. 먼저 헤어 트리거에서 스타일을 설정하세요.</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>활성화된 염색 색상이 없습니다. 먼저 염색은 끝까지에서 색상을 활성화하세요.</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN}이(가) 새 헤어스타일을 곰곰이 생각하고 있습니다.</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>대신 새 헤어스타일을 곰곰이 생각해 보기로 했습니다.</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>끔</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>경미</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>심각</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>극심</OMW_MulletOver_Extreme>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] Mullet Over (обдумай как следует)</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>Психические срывы</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>Прическа на грани</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>Иерархия причесок</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>Стойкое окрашивание</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>Отладка</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>Вероятность того, что вместо конкретного психического срыва начнется стрижка. Проверка вероятности выполняется только непосредственно перед началом срыва и только если на карте доступна парикмахерская станция (или аналогичное оборудование). Если проверка не пройдена или подходящей станции нет, происходит обычный психический срыв. Настройте прически, входящие в пул стрижек для каждого уровня интенсивности срыва.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>Загрузите колонию и выберите карту, чтобы увидеть срывы, для которых BreakCanOccur возвращает успех у созданного взрослого колониста.</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>Сбросить настройки</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>Экспортировать в XML</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>Настройки причесок по умолчанию экспортированы в {0}</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>Не удалось экспортировать настройки причесок по умолчанию: {0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>Экспортировать в Def</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>Отключенные цвета волос экспортированы в {0}</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>Не удалось экспортировать отключенные цвета волос: {0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>Отключено</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>Включить журнал отладки</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>Записывать каждую проверку Mullet Over, заданный процент, результат и причину.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN} направляется на стрижку.</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>Не удалось начать стрижку: {0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>Для этого действия отладки нужна загруженная карта.</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>Ни один MentalBreakDef не прошел BreakCanOccur для созданного взрослого колониста, используемого как образец.</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>Рядом с выбранной клеткой недостаточно свободного места, чтобы разместить по одной поддерживаемой парикмахерской станции или парикмахерскому столу для каждого подходящего психического срыва.</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>Не удалось найти три свободные соседние клетки для полных стопок краски.</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>Не удалось создать тестовых колонистов для отладки. Подробности см. в Player.log.</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>Создано тестовых колонистов: {0}. Их психические срывы с заданными названиями будут запущены через 5 секунд.</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver — создать пешек на грани срыва</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver — легкий</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver — серьезный</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver — крайний</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>Нет парикмахерской станции или поддерживаемой альтернативной мебели.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>Нет доступной для прохода и резервирования парикмахерской станции или поддерживаемой альтернативной мебели.</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>Не удалось выбрать подходящую прическу.</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>Не удалось запустить задание на стрижку.</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>Не удалось запустить психическое состояние Mullet Over.</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>На этой карте нет свободных колонистов игрока.</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>Не удалось найти свободную площадку достаточного размера, чтобы выстроить колонистов.</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>Колонисты ({0}) выстроены по алфавиту для общего снимка. Они будут стоять на месте 30 секунд.</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>Интенсивность</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>Моды</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>Все</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>Все моды</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>Неизвестный мод</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>Вариации окраски</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>Случайный вариант</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>Нажмите «Случайный вариант», чтобы просмотреть окрашенные прически.</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>Для этой интенсивности нет подходящих причесок. Сначала настройте их в разделе «Прическа на грани».</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>Нет включенных цветов краски. Сначала включите цвета в разделе «Стойкое окрашивание».</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN} обдумывает новую прическу.</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>Вместо этого они решили обдумать новую прическу.</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>Выкл.</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>Легкий</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>Серьезный</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>Крайний</OMW_MulletOver_Extreme>
+</LanguageData>

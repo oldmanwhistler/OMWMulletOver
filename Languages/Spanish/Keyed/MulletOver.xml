@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] Mullet Over (Piénsalo bien)</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>Colapsos mentales</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>Peinado al límite</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>Jerarquía capilar</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>Resiste a la tintura</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>Depuración</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>La probabilidad de que un colapso mental concreto provoque un corte de pelo en su lugar. La probabilidad solo se comprueba justo antes de que empiece el colapso mental y únicamente si hay una estación de peinado (o equivalente) disponible en el mapa. Si no sale, o no hay una estación adecuada, el colapso mental normal sigue adelante. Configura los peinados que formarán parte de la selección para cada intensidad de colapso mental.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>Carga una colonia y selecciona un mapa para mostrar los colapsos que superan BreakCanOccur en un colono adulto generado.</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>Restablecer valores predeterminados</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>Exportar a XML</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>Valores predeterminados de peinados exportados a {0}</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>No se pudieron exportar los valores predeterminados de peinados: {0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>Exportar a Def</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>Colores de pelo desactivados exportados a {0}</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>No se pudieron exportar los colores de pelo desactivados: {0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>Desactivado</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>Activar registro de depuración</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>Registra cada comprobación de Mullet Over, su porcentaje configurado, el resultado y el motivo.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN} va a cortarse el pelo.</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>No se pudo iniciar el corte de pelo: {0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>Esta acción de depuración requiere un mapa cargado.</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>Ningún MentalBreakDef superó BreakCanOccur en el colono adulto generado de referencia.</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>No hay suficiente espacio libre cerca de la casilla seleccionada para colocar una estación de peinado compatible o una mesa de barbero por cada colapso mental admisible.</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>No se pudieron encontrar tres casillas cercanas despejadas para pilas completas de tintes.</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>No se pudieron generar los colonos de prueba para la depuración. Consulta Player.log para más detalles.</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>Se generaron {0} colonos de prueba. Se intentará provocar sus colapsos mentales indicados en 5 segundos.</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - Generar peones al borde del colapso</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver leve</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver grave</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver extremo</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>No hay ninguna estación de peinado ni alternativa de mobiliario compatible disponible.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>No hay ninguna estación de peinado accesible y reservable ni alternativa de mobiliario compatible disponible.</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>No se pudo seleccionar ningún peinado válido.</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>No se pudo iniciar el trabajo de corte de pelo.</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>No se pudo iniciar el estado mental Mullet Over.</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>No hay colonos libres del jugador en este mapa.</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>No se encontró una zona despejada y suficientemente grande para alinear a los colonos.</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>Se alinearon {0} colonos por orden alfabético para una foto policial. Mantendrán la posición durante 30 segundos.</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>Intensidad</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>Mods</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>Todos</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>Todos los mods</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>Mod desconocido</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>Permutación</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>Aleatorizar</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>Pulsa Aleatorizar para previsualizar los peinados teñidos.</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>Ningún peinado coincide con esta intensidad. Configura primero los estilos en Peinado al límite.</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>No hay colores de tinte activados. Activa los colores primero en Resiste a la tintura.</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN} está pensando en un nuevo peinado.</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>Decidió pensar en un nuevo peinado en su lugar.</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>Desactivado</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>Leve</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>Grave</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>Extremo</OMW_MulletOver_Extreme>
+</LanguageData>

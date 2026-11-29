@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] Mullet Over (Médite là-dessus)</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>Crises mentales</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>Coupe de cheveux à vif</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>Hiérarchie capillaire</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>Teinture sans concession</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>Débogage</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>La probabilité qu’une crise mentale précise déclenche une coupe de cheveux à la place. Elle n’est vérifiée qu’au moment où la crise mentale est sur le point de commencer, et uniquement si une station de coiffure (ou un équivalent) est disponible sur la carte. Si le tirage échoue ou qu’aucune station adaptée n’est disponible, la crise mentale normale se poursuit. Configurez les coiffures incluses dans la sélection pour chaque niveau d’intensité de crise mentale.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>Chargez une colonie et sélectionnez une carte pour afficher les crises qui satisfont BreakCanOccur sur un colon adulte généré.</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>Rétablir les valeurs par défaut</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>Exporter en XML</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>Valeurs par défaut des coiffures exportées vers {0}</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>Impossible d’exporter les valeurs par défaut des coiffures : {0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>Exporter vers Def</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>Couleurs de cheveux désactivées exportées vers {0}</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>Impossible d’exporter les couleurs de cheveux désactivées : {0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>Désactivé</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>Activer les journaux de débogage</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>Consigner chaque vérification de Mullet Over, son pourcentage configuré, le résultat et la raison.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN} va se faire couper les cheveux.</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>Impossible de commencer la coupe de cheveux : {0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>Cette action de débogage nécessite une carte chargée.</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>Aucun MentalBreakDef n’a satisfait BreakCanOccur sur le colon adulte généré de référence.</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>Il n’y a pas assez d’espace libre près de la case sélectionnée pour placer une station de coiffure compatible ou une table de barbier par crise mentale admissible.</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>Impossible de trouver trois cases dégagées à proximité pour des piles complètes de teinture.</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>Impossible de générer les colons de test du débogage. Consultez Player.log pour plus de détails.</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>{0} colons de test ont été générés. Leurs crises mentales nommées seront tentées dans 5 secondes.</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - Faire apparaître des pions au bord de la crise</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver mineur</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver majeur</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver extrême</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>Aucune station de coiffure ni solution d’ameublement compatible n’est disponible.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>Aucune station de coiffure accessible et réservable, ni solution d’ameublement compatible, n’est disponible.</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>Aucune coiffure admissible n’a pu être sélectionnée.</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>Impossible de démarrer le travail de coupe de cheveux.</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>Impossible de démarrer l’état mental Mullet Over.</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>Aucun colon libre du joueur n’est présent sur cette carte.</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>Impossible de trouver une zone dégagée assez grande pour aligner les colons.</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>{0} colons ont été alignés par ordre alphabétique pour une photo d’identité. Ils garderont leur place pendant 30 secondes.</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>Intensité</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>Mods</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>Tous</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>Tous les mods</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>Mod inconnu</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>Permu-tation</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>Aléatoriser</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>Appuyez sur Aléatoriser pour prévisualiser les coiffures teintes.</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>Aucune coiffure ne correspond à cette intensité. Configurez d’abord les styles dans Coupe de cheveux à vif.</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>Aucune couleur de teinture n’est activée. Activez-en d’abord dans Teinture sans concession.</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN} réfléchit à une nouvelle coiffure.</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>La personne a préféré réfléchir à une nouvelle coiffure.</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>Désactivé</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>Mineur</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>Majeur</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>Extrême</OMW_MulletOver_Extreme>
+</LanguageData>

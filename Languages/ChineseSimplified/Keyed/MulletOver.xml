@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] 鱼尾头（仔细想想）</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>精神崩溃</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>发型选择</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>发型层级</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>染发到底</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>调试</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>特定精神崩溃改为触发理发的概率。只有在精神崩溃即将真正开始，且地图上有造型台（或等效设施）时才会检定此概率。若检定失败或没有合适的设施，则照常发生精神崩溃。请为每种精神崩溃强度配置可加入鱼尾头发型池的发型。</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>载入一个殖民地并选择地图，以显示对生成的成年殖民者通过 BreakCanOccur 检查的精神崩溃。</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>恢复默认设置</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>导出为 XML</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>已将默认发型导出到 {0}</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>无法导出默认发型：{0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>导出为 Def</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>已将禁用的发色导出到 {0}</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>无法导出禁用的发色：{0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>已禁用</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>启用调试日志</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>记录每次 Mullet Over 检查、配置的概率、结果及原因。</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN}正前去理发。</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>无法开始理发：{0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>此调试操作需要先载入地图。</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>基准生成的成年殖民者没有任何 MentalBreakDef 通过 BreakCanOccur 检查。</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>点击位置附近没有足够的空地，无法为每种符合条件的精神崩溃放置一台受支持的造型台或理发桌。</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>附近找不到三个空地格来放置满堆染发剂。</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>无法生成调试测试殖民者。详情请查看 Player.log。</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>已生成 {0} 名测试殖民者。5 秒后将尝试触发他们指定的精神崩溃。</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - 生成濒临崩溃的角色</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver 轻度</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver 中度</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver 极度</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>没有可用的造型台或受支持的替代家具。</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>没有可到达且可预订的造型台或受支持的替代家具。</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>无法选择符合条件的发型。</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>无法开始理发工作。</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>无法进入 Mullet Over 精神状态。</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>此地图上没有空闲的玩家殖民者。</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>找不到足够大的空旷方形区域来排列殖民者。</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>已按字母顺序排列 {0} 名殖民者拍摄合照。他们会保持位置 30 秒。</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>强度</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>模组</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>全部</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>所有模组</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>未知模组</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>排列组合</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>随机生成</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>点击“随机生成”预览染色后的发型。</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>没有符合此强度的发型。请先在“发型选择”中配置发型。</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>没有启用的染发颜色。请先在“染发到底”中启用颜色。</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN}正在琢磨换个新发型。</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>他们决定改为琢磨一个新发型。</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>关闭</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>轻度</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>中度</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>极度</OMW_MulletOver_Extreme>
+</LanguageData>

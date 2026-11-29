@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MulletOver_SettingsCategory>[OMW] マレット・オーバー（じっくり考えよう）</OMW_MulletOver_SettingsCategory>
+  <OMW_MulletOver_MentalBreaks>精神崩壊</OMW_MulletOver_MentalBreaks>
+  <OMW_MulletOver_HairStyles>ヘア・トリガー</OMW_MulletOver_HairStyles>
+  <OMW_MulletOver_Hairarchy>ヘア階層</OMW_MulletOver_Hairarchy>
+  <OMW_MulletOver_DyeHard>染めにこだわる</OMW_MulletOver_DyeHard>
+  <OMW_MulletOver_Debug>デバッグ</OMW_MulletOver_Debug>
+  <OMW_MulletOver_ChanceDescription>特定の精神崩壊が発生する代わりに、散髪が始まる確率です。確率判定は精神崩壊が実際に始まる直前にのみ行われ、マップ上でスタイリング台（または同等の設備）が利用可能な場合に限られます。判定に失敗した場合、または適切な設備がない場合は、通常どおり精神崩壊が発生します。精神崩壊の強度ごとに、マレット候補に含める髪型を設定してください。</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_BreakFilterNeedsMap>コロニーを読み込み、マップを選択すると、生成された成人入植者で BreakCanOccur を通過する精神崩壊が表示されます。</OMW_MulletOver_BreakFilterNeedsMap>
+  <OMW_MulletOver_Reset>初期設定に戻す</OMW_MulletOver_Reset>
+  <OMW_MulletOver_ExportXml>XMLにエクスポート</OMW_MulletOver_ExportXml>
+  <OMW_MulletOver_ExportSuccess>髪型の初期設定を {0} にエクスポートしました</OMW_MulletOver_ExportSuccess>
+  <OMW_MulletOver_ExportFailed>髪型の初期設定をエクスポートできませんでした: {0}</OMW_MulletOver_ExportFailed>
+  <OMW_MulletOver_ExportToDef>Defにエクスポート</OMW_MulletOver_ExportToDef>
+  <OMW_MulletOver_HairColorsExportSuccess>無効化した髪色を {0} にエクスポートしました</OMW_MulletOver_HairColorsExportSuccess>
+  <OMW_MulletOver_HairColorsExportFailed>無効化した髪色をエクスポートできませんでした: {0}</OMW_MulletOver_HairColorsExportFailed>
+  <OMW_MulletOver_Disabled>無効</OMW_MulletOver_Disabled>
+  <OMW_MulletOver_DebugLogging>デバッグログを有効化</OMW_MulletOver_DebugLogging>
+  <OMW_MulletOver_DebugDescription>Mullet Over の各判定、設定された確率、結果、および理由を記録します。</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_DebugStarted>{PAWN}は散髪に向かっています。</OMW_MulletOver_DebugStarted>
+  <OMW_MulletOver_DebugFailed>散髪を開始できませんでした: {0}</OMW_MulletOver_DebugFailed>
+  <OMW_MulletOver_DebugSetupNoMap>このデバッグ操作には読み込み済みのマップが必要です。</OMW_MulletOver_DebugSetupNoMap>
+  <OMW_MulletOver_DebugSetupNoEligibleBreaks>基準となる生成済み成人入植者で BreakCanOccur を通過する MentalBreakDef がありません。</OMW_MulletOver_DebugSetupNoEligibleBreaks>
+  <OMW_MulletOver_DebugSetupNoStations>対象となる精神崩壊ごとに、対応するスタイリング台または理髪椅子を配置できる十分な空き地が、クリックしたセルの近くにありません。</OMW_MulletOver_DebugSetupNoStations>
+  <OMW_MulletOver_DebugSetupNoDyeCells>染料を最大量積める、近くの空きセルを3つ見つけられませんでした。</OMW_MulletOver_DebugSetupNoDyeCells>
+  <OMW_MulletOver_DebugSetupFailed>デバッグ用の入植者を生成できませんでした。詳細は Player.log を確認してください。</OMW_MulletOver_DebugSetupFailed>
+  <OMW_MulletOver_DebugSetupSuccess>テスト用入植者を{0}人出現させました。名前付きの精神崩壊を5秒後に試みます。</OMW_MulletOver_DebugSetupSuccess>
+  <OMW_MulletOver_DebugSpawnBreakdownAction>MulletOver - 精神崩壊寸前のポーンを出現させる</OMW_MulletOver_DebugSpawnBreakdownAction>
+  <OMW_MulletOver_DebugMulletOverMinorAction>MulletOver 軽度</OMW_MulletOver_DebugMulletOverMinorAction>
+  <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver 重度</OMW_MulletOver_DebugMulletOverMajorAction>
+  <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver 極度</OMW_MulletOver_DebugMulletOverExtremeAction>
+  <OMW_MulletOver_DebugReasonNoStylingStation>スタイリング台または対応する代替家具がありません。</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonNoReachableStation>到達・予約可能なスタイリング台または対応する代替家具がありません。</OMW_MulletOver_DebugReasonNoReachableStation>
+  <OMW_MulletOver_DebugReasonNoEligibleHair>条件に合う髪型を選べませんでした。</OMW_MulletOver_DebugReasonNoEligibleHair>
+  <OMW_MulletOver_DebugReasonJobFailed>散髪ジョブを開始できませんでした。</OMW_MulletOver_DebugReasonJobFailed>
+  <OMW_MulletOver_DebugReasonStateFailed>Mullet Over の精神状態を開始できませんでした。</OMW_MulletOver_DebugReasonStateFailed>
+  <OMW_MulletOver_MugShotNoColonists>このマップに自由に行動できるプレイヤー入植者がいません。</OMW_MulletOver_MugShotNoColonists>
+  <OMW_MulletOver_MugShotNoSpace>入植者を整列させるのに十分な広さの空き地が見つかりませんでした。</OMW_MulletOver_MugShotNoSpace>
+  <OMW_MulletOver_MugShotSuccess>入植者{0}人を集合写真用にアルファベット順で並べました。30秒間その場に留まります。</OMW_MulletOver_MugShotSuccess>
+  <OMW_MulletOver_IntensityFilter>強度</OMW_MulletOver_IntensityFilter>
+  <OMW_MulletOver_ModsFilter>MOD</OMW_MulletOver_ModsFilter>
+  <OMW_MulletOver_All>すべて</OMW_MulletOver_All>
+  <OMW_MulletOver_AllMods>すべてのMOD</OMW_MulletOver_AllMods>
+  <OMW_MulletOver_UnknownMod>不明なMOD</OMW_MulletOver_UnknownMod>
+  <OMW_MulletOver_PermUtation>染め分け</OMW_MulletOver_PermUtation>
+  <OMW_MulletOver_Randomize>ランダム化</OMW_MulletOver_Randomize>
+  <OMW_MulletOver_PermutationPrompt>「ランダム化」を押すと、染色した髪型をプレビューできます。</OMW_MulletOver_PermutationPrompt>
+  <OMW_MulletOver_PermutationNoStyles>この強度に合う髪型がありません。まず「ヘア・トリガー」で髪型を設定してください。</OMW_MulletOver_PermutationNoStyles>
+  <OMW_MulletOver_PermutationNoColors>有効な染料がありません。まず「染めにこだわる」で色を有効にしてください。</OMW_MulletOver_PermutationNoColors>
+  <OMW_MulletOver_StateInspect>{PAWN}は新しい髪型をじっくり考えています。</OMW_MulletOver_StateInspect>
+  <OMW_MulletOver_Reason>代わりに、新しい髪型をじっくり考えることにしました。</OMW_MulletOver_Reason>
+  <OMW_MulletOver_Off>オフ</OMW_MulletOver_Off>
+  <OMW_MulletOver_Minor>軽度</OMW_MulletOver_Minor>
+  <OMW_MulletOver_Major>重度</OMW_MulletOver_Major>
+  <OMW_MulletOver_Extreme>極度</OMW_MulletOver_Extreme>
+</LanguageData>
