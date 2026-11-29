@@ -1,12 +1,12 @@
 # [OMW] Mullet Over (Mull It Over)
 
 - EN: Adds a random chance that a mental break will be replaced by a bad haircut. Just like real life.
-- ZH: 
-- KO: 
-- JA: 
-- RU: 
-- ES: 
-- FR: 
+- ZH: 增加精神崩溃被糟糕发型替代的随机概率。就像现实生活一样。
+- KO: 정신 이상이 무작위로 엉망인 헤어스타일로 대체될 확률을 추가합니다. 현실에서도 그렇듯이요.
+- JA: 精神崩壊がランダムでひどい髪型に置き換わる確率を追加します。まるで現実のように。
+- RU: Добавляет случайный шанс, что психический срыв будет заменён неудачной стрижкой. Прямо как в реальной жизни.
+- ES: Añade una probabilidad aleatoria de que una crisis mental sea reemplazada por un mal corte de pelo. Como en la vida real.
+- FR: Ajoute une chance aléatoire qu'une crise mentale soit remplacée par une mauvaise coupe de cheveux. Comme dans la vraie vie !
 
 [Demo](https://youtu.be/29xkBk3Olhc)
 
@@ -15,6 +15,12 @@
 - Mod settings for configuring the chance to replace a mental break with a haircut.
 - Mod settings for selecting the bad hair cuts.
 - No additional hair styles, but works with any modded hair styles.
+
+![Mental break can randomly be replaced by a bad hair cut](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/change.png)
+
+## Mod Settings
+
+[Full documentation for mod settings](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/ModSettings.md)
 
 ### Mod Setting: Mental Break
 
@@ -51,17 +57,15 @@ BetMGM's "mullet over" ad campaign.
 ## Supported Mods
 
 - These hair mods will add hairs to the default minor, major, and extreme pools. They are not required.
-- I highly recommend "Absolute Legends: Hair" and "Rusty's Hairs" for what they add.
-
-- Anomaly DLC - Adds cultist and ghoul hairs to the defaults pools.
-- [Vanilla Hairs Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256) - 710k subs
-- [Hard Times: Hair and Beards](https://steamcommunity.com/sharedfiles/filedetails/?id=3092175321) - 122k subs
-- [Roo's HD Hairstyles (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3559870636) - 6k subs+
-- [Rusty's Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=3636356090) - 38k subs
-- [Absolute Legends: Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2195744587) - 31k subs
-  
-- [List of styling mods tested for compatibility](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/Compatibility.md)
-- [List of hair mods considered for defaults](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/HairMods.md)
+  - Anomaly DLC - Adds cultist and ghoul hairs to the defaults pools.
+  - [Vanilla Hairs Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256) - 710k subs
+  - [Hard Times: Hair and Beards](https://steamcommunity.com/sharedfiles/filedetails/?id=3092175321) - 122k subs
+  - [Roo's HD Hairstyles (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3559870636) - 6k subs+
+  - [Rusty's Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=3636356090) - 38k subs
+  - [Absolute Legends: Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2195744587) - 31k subs  
+  - I highly recommend "Absolute Legends: Hair" and "Rusty's Hairs" for what they add.
+- [List of Ideology style station mods tested for compatibility](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/Compatibility.md)
+- [List of hair mods considered](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/HairMods.md)
 - [API for adding support for other mods](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/API.mod)
 
 ## Technical Details
@@ -70,8 +74,6 @@ BetMGM's "mullet over" ad campaign.
 - Tested with [FIXME mods](FIXME).
 
 ## Language Support
-
-FIXME
 
 - English with machine translations for Simplified Chinese, Korean, Japanese, Russian, Spanish, and French.
 
