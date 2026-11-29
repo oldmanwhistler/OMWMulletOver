@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <OMWMulletOver.OMW_MulletOverStylingStationDef>
+    <defName>OMW_MulletOver_StylingStation_Vanilla</defName>
+    <thingDef>StylingStation</thingDef>
+  </OMWMulletOver.OMW_MulletOverStylingStationDef>
+
+  <OMWMulletOver.OMW_MulletOverStylingStationDef MayRequire="VanillaExpanded.VHE">
+    <defName>OMW_MulletOver_StylingStation_VanillaHairExpandedBarberTable</defName>
+    <thingDef>VHE_TableBarber</thingDef>
+  </OMWMulletOver.OMW_MulletOverStylingStationDef>
+
+  <OMWMulletOver.OMW_MulletOverStylingStationDef MayRequire="stylingstation.1x1">
+    <defName>OMW_MulletOver_StylingStation_StylingStation1x1</defName>
+    <thingDef>StylingStationS</thingDef>
+  </OMWMulletOver.OMW_MulletOverStylingStationDef>
+</Defs>

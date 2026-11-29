@@ -2,7 +2,7 @@
 
 ## Not Compatible
 
-Other mods that patch MentalBreaker.TryDoMentalBreak() need to be tested.
+Any other mods that patch MentalBreaker.TryDoMentalBreak() should be tested.
 
 ### Compatible
 
@@ -12,10 +12,10 @@ Other mods that patch MentalBreaker.TryDoMentalBreak() need to be tested.
 ## Tested
 
 - [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2947607004) - no special compatibility required
+- [Self Dyeing](https://steamcommunity.com/sharedfiles/filedetails/?id=2562859859) - no special compatibility required
+- [No Automatic Styling Station](https://steamcommunity.com/sharedfiles/filedetails/?id=2879173646) - no special compatibility required
 
 ## To Test
 
-- [Self Dyeing](https://steamcommunity.com/sharedfiles/filedetails/?id=2562859859) - 125k
-- [No Automatic Styling Station](https://steamcommunity.com/sharedfiles/filedetails/?id=2879173646) - 8k subs
 - [Dye Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3847556088) - new
 - [Color Favorite Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3847551802) - new

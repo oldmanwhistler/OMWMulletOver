@@ -1,6 +1,6 @@
 # [OMW] Mullet Over (Mull It Over)
 
-- EN: Replace a mental break with a bad haircut.
+- EN: Adds a random chance that a mental break will be replaced by a bad haircut. Just like real life.
 - ZH: 
 - KO: 
 - JA: 
@@ -8,17 +8,20 @@
 - ES: 
 - FR: 
 
+[Demo](https://youtu.be/29xkBk3Olhc)
+
 ## What You Get
 
-- Mod settings for configuring the chance to switch a mental break for a haircut, hair styles, and hair colours.
+- Mod settings for configuring the chance to replace a mental break with a haircut.
+- Mod settings for selecting the bad hair cuts.
 - No additional hair styles, but works with any modded hair styles.
 
 ### Mod Setting: Mental Break
 
 Each mental break has a configurable chance from 0% to 100% for a pawn to avoid the mental break by giving themselves a hair cut.
 
-- Minor breaks default to 30%, Major breaks default to 15%, Extreme breaks default to 5%
-- Setting a mental break to 100% means it will always be replaced by a hair cut. Useful for disabling mental breaks you hate.
+- Minor breaks default to 30%, Major breaks default to 15%, Extreme breaks default to 5%.
+- Setting a mental break to 100% means it will always be replaced by a hair cut. Useful for disabling specific mental breaks.
 - Supports all mental breaks added by mods.
 
 ### Mod Setting: Hair Trigger
@@ -27,34 +30,43 @@ For each hair style, select what mental break intensity can trigger that hair st
 
 ### Mod Setting: Hairarchy
 
-Show all of the hair styles configured for each mental break intensity. Visualizer.
+Show all of the hair styles configured for each mental break intensity. Visualize what you have configured.
 
-### Mod Setting: 
+### Mod Setting: Dye Hard
 
-- For each hair style you can say which intentity of mental break can choose that hair cut. The Hairarchy tab will let you see all the enabled hairs for each intensity.
-  - Sensible defaults for all DLC hair.
-  - Supports all hair styles added by mods.
-- 
+Choose which random hair colours are allowed.
+
+### Mod Setting: Perm-uation
+
+Play with randomizing hair styles for different mental break intensities. Visualize what you have configured.
 
 ## Inspiration
 
 BetMGM's "mullet over" ad campaign.
 
-![Mullet Over](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/mullet_over.jpg)
-
 ## Requirements
 
-- Ideology DLC (for styling station)
-
+- Ideology DLC
+  
 ## Supported Mods
 
-These aren't required but they will be automatically configured to be use if installed.
+- These hair mods will add hairs to the default minor, major, and extreme pools. They are not required.
+- I highly recommend "Absolute Legends: Hair" and "Rusty's Hairs" for what they add.
 
-- [Absolute Legends: Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2195744587) - I can't recommend this enough because of all of the mullets it adds.
+- Anomaly DLC - Adds cultist and ghoul hairs to the defaults pools.
+- [Vanilla Hairs Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256) - 710k subs
+- [Hard Times: Hair and Beards](https://steamcommunity.com/sharedfiles/filedetails/?id=3092175321) - 122k subs
+- [Roo's HD Hairstyles (continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3559870636) - 6k subs+
+- [Rusty's Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=3636356090) - 38k subs
+- [Absolute Legends: Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=2195744587) - 31k subs
+  
+- [List of styling mods tested for compatibility](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/Compatibility.md)
+- [List of hair mods considered for defaults](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/HairMods.md)
+- [API for adding support for other mods](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/API.mod)
 
 ## Technical Details
 
-- Safe to add to save. Safe to remove from a save when there aren't any pawns giving themself a "Mull It Over" haircut.
+- Safe to add to save. Safe to remove from a save when there aren't any pawns giving themself a "MulletOver" haircut.
 - Tested with [FIXME mods](FIXME).
 
 ## Language Support

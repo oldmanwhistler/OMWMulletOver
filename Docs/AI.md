@@ -5,8 +5,10 @@ This is a free mod with an AI disclosure so you can easily avoid it if that is y
 ## How AI was used
 
 - [Atlas](https://github.com/lordfelixmotosr/atlas)
-  - scaffolding, publishing, reviewing, testing, machine translation
+  - scaffolding, reviewing, testing, machine translation, publishing
 - GTP-6 Luna
+  - mod icon and mod preview images
+  - coding
 
 ## Anti-AI
 
