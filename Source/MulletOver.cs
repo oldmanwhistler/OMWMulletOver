@@ -955,6 +955,11 @@ namespace OMWMulletOver
             try
             {
                 if (!Traverse.Create(__instance).Method("CanHaveMentalBreak").GetValue<bool>()) return true;
+                if (breakDef?.Worker == null || !breakDef.Worker.BreakCanOccur(___pawn))
+                {
+                    __result = false;
+                    return false;
+                }
                 if (!MulletOverLogic.TryReplaceBreak(___pawn, breakDef)) return true;
                 __result = true;
                 return false;
@@ -983,6 +988,7 @@ namespace OMWMulletOver
                 MentalBreakDef selectedDef = def;
                 node.pawnAction = pawn =>
                 {
+                    if (selectedDef.Worker == null || !selectedDef.Worker.BreakCanOccur(pawn)) return;
                     if (!MulletOverLogic.TryReplaceBreak(pawn, selectedDef)) vanillaAction(pawn);
                     DebugActionsUtility.DustPuffFrom(pawn);
                 };
