@@ -91,11 +91,8 @@ namespace OMWMulletOver
                         profile.traits.Add(new MulletOverTraitSnapshot { def = trait.def, degree = trait.Degree });
                     }
                 }
-                foreach (MentalBreakDef def in DefDatabase<MentalBreakDef>.AllDefsListForReading
-                    .OrderBy(d => d.intensity).ThenBy(d => d.defName, StringComparer.OrdinalIgnoreCase))
-                {
-                    if (def.Worker != null && def.Worker.BreakCanOccur(probe)) profile.breakDefs.Add(def);
-                }
+                profile.breakDefs.AddRange(DefDatabase<MentalBreakDef>.AllDefsListForReading
+                    .OrderBy(d => d.intensity).ThenBy(d => d.defName, StringComparer.OrdinalIgnoreCase));
                 cache[map.uniqueID] = profile;
                 return profile;
             }
