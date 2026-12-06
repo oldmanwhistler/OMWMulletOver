@@ -212,7 +212,7 @@ namespace OMWMulletOver
             MulletOverBaselineProfile profile = MulletOverBaselineBreaks.ForMap(Find.CurrentMap);
             List<MentalBreakDef> defs = profile?.breakDefs ?? new List<MentalBreakDef>();
             Rect scrollRect = rect;
-            scrollRect.yMax -= 42f;
+            scrollRect.yMax -= Prefs.DevMode ? 80f : 42f;
             Rect view = new Rect(0f, 0f, scrollRect.width - 16f, Mathf.Max(scrollRect.height * 4f, defs.Count * 50f + 360f));
             Widgets.BeginScrollView(scrollRect, ref scroll, view);
             Listing_Standard listing = new Listing_Standard();
@@ -236,6 +236,21 @@ namespace OMWMulletOver
             }
             listing.End();
             Widgets.EndScrollView();
+            if (Prefs.DevMode)
+            {
+                float buttonGap = 6f;
+                float buttonWidth = (rect.width - buttonGap * 3f) / 4f;
+                string[] presets = { "0%", "33%", "66%", "100%" };
+                float[] values = { 0f, 33f, 66f, 100f };
+                for (int i = 0; i < presets.Length; i++)
+                {
+                    int index = i;
+                    Rect button = new Rect(rect.x + index * (buttonWidth + buttonGap), rect.yMax - 74f, buttonWidth, 32f);
+                    if (Widgets.ButtonText(button, presets[index]))
+                        foreach (MentalBreakDef def in defs)
+                            Settings.breakChances[def.defName] = values[index];
+                }
+            }
             if (Widgets.ButtonText(new Rect(rect.x, rect.yMax - 36f, rect.width, 34f), "OMW_MulletOver_Reset".Translate()))
                 Settings.breakChances.Clear();
         }
