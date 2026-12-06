@@ -73,6 +73,16 @@ BetMGM's "mullet over" ad campaign.
 - Safe to add to save. Safe to remove from a save when there aren't any pawns giving themself a "MulletOver" haircut.
 - Tested with [FIXME mods](FIXME).
 
+### Patches
+
+- Patches "Snap Out!" so Snap Out doesn't try to calm down a bad hair cut.
+
+### Compatibility
+
+Works with Vanilla Traits Expanded, Dubs Break Mod, SF Grim Reality, Therapy, Progression Therapy, Configurable Mental Breaks, Chill the Fork Out, No Slave Mental Breaks, Mood and Mental Breaks.
+
+[Update-to-date compatibility list.](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/Compatibility.md)
+
 ## Language Support
 
 - English with machine translations for Simplified Chinese, Korean, Japanese, Russian, Spanish, and French.
