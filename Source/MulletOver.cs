@@ -950,10 +950,11 @@ namespace OMWMulletOver
     [HarmonyPatch(typeof(MentalBreaker), nameof(MentalBreaker.TryDoMentalBreak))]
     public static class Patch_MentalBreaker_TryDoMentalBreak
     {
-        public static bool Prefix(Pawn ___pawn, MentalBreakDef breakDef, ref bool __result)
+        public static bool Prefix(MentalBreaker __instance, Pawn ___pawn, MentalBreakDef breakDef, ref bool __result)
         {
             try
             {
+                if (!Traverse.Create(__instance).Method("CanHaveMentalBreak").GetValue<bool>()) return true;
                 if (!MulletOverLogic.TryReplaceBreak(___pawn, breakDef)) return true;
                 __result = true;
                 return false;
