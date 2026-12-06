@@ -116,6 +116,11 @@ namespace OMWMulletOver
             }
         }
 
+        public static List<MentalBreakDef> ForSettings() => DefDatabase<MentalBreakDef>.AllDefsListForReading
+            .OrderBy(d => d.intensity)
+            .ThenBy(d => d.defName, StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
         public static void ApplyBaselineProfile(Pawn pawn, MulletOverBaselineProfile profile)
         {
             if (pawn == null || profile == null) return;
@@ -210,8 +215,7 @@ namespace OMWMulletOver
 
         private void DrawBreakSettings(Rect rect)
         {
-            MulletOverBaselineProfile profile = MulletOverBaselineBreaks.ForMap(Find.CurrentMap);
-            List<MentalBreakDef> defs = profile?.breakDefs ?? new List<MentalBreakDef>();
+            List<MentalBreakDef> defs = MulletOverBaselineBreaks.ForSettings();
             Rect scrollRect = rect;
             scrollRect.yMax -= Prefs.DevMode ? 80f : 42f;
             Rect view = new Rect(0f, 0f, scrollRect.width - 16f, Mathf.Max(scrollRect.height * 4f, defs.Count * 50f + 360f));
@@ -971,10 +975,12 @@ namespace OMWMulletOver
         public static void Postfix(ref List<DebugActionNode> __result)
         {
             if (__result == null) return;
+            HashSet<string> listedBreakDefs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (DebugActionNode node in __result)
             {
                 MentalBreakDef def = DefDatabase<MentalBreakDef>.GetNamedSilentFail(node.label);
                 if (def == null || node.pawnAction == null) continue;
+                listedBreakDefs.Add(def.defName);
                 Action<Pawn> vanillaAction = node.pawnAction;
                 MentalBreakDef selectedDef = def;
                 node.pawnAction = pawn =>
