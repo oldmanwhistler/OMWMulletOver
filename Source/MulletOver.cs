@@ -166,6 +166,7 @@ namespace OMWMulletOver
             Settings = GetSettings<MulletOverSettings>();
             var harmony = new Harmony("oldmanwhistler.MulletOver");
             harmony.PatchAll();
+            Patch_SnapOut_CalmPawnDown.TryApply(harmony);
         }
 
         internal static void LogConfiguredHairStyles()
@@ -916,6 +917,32 @@ namespace OMWMulletOver
         {
             if (OMWMulletOverMod.Settings?.debugLogging == true)
                 Log.Message($"[OMW] Mullet Over check for {pawn.LabelShort} / {breakDef.defName}: configured {chance:0.#}% chance; {(succeeded ? "SUCCEEDED" : "FAILED")} ({detail}).");
+        }
+    }
+
+    public static class Patch_SnapOut_CalmPawnDown
+    {
+        public static void TryApply(Harmony harmony)
+        {
+            if (ModLister.GetActiveModWithIdentifier("weilbyte.snapout") == null) return;
+            Type workGiverType = AccessTools.TypeByName("SnapOut.WorkGiver_CalmPawnDown");
+            var target = workGiverType == null ? null : AccessTools.Method(workGiverType, "JobOnThing", new[] { typeof(Pawn), typeof(Thing), typeof(bool) });
+            if (target == null)
+            {
+                Log.Warning("[OMW] Snap Out! is active, but its calm-down work giver could not be found for compatibility patching.");
+                return;
+            }
+            harmony.Patch(target, prefix: new HarmonyMethod(typeof(Patch_SnapOut_CalmPawnDown), nameof(Prefix)));
+        }
+
+        public static bool Prefix(Pawn pawn, Thing targetThing, ref Job __result)
+        {
+            if (targetThing is Pawn targetPawn && targetPawn.MentalState is MentalState_MulletOver)
+            {
+                __result = null;
+                return false;
+            }
+            return true;
         }
     }
 

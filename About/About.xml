@@ -21,5 +21,6 @@
   <loadAfter>
     <li>brrainz.harmony</li>
     <li>Ludeon.RimWorld.Ideology</li>
+    <li>weilbyte.snapout</li>
   </loadAfter>
 </ModMetaData>
