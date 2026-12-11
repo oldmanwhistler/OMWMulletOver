@@ -36,6 +36,7 @@
   <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver Major</OMW_MulletOver_DebugMulletOverMajorAction>
   <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver Extreme</OMW_MulletOver_DebugMulletOverExtremeAction>
   <OMW_MulletOver_DebugReasonNoStylingStation>No styling station or supported furniture alternative is available.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonBaldOnly>This pawn has an active Hair_BaldOnly gene.</OMW_MulletOver_DebugReasonBaldOnly>
   <OMW_MulletOver_DebugReasonNoReachableStation>No reachable, reservable styling station or supported furniture alternative is available.</OMW_MulletOver_DebugReasonNoReachableStation>
   <OMW_MulletOver_DebugReasonNoEligibleHair>No eligible hairstyle could be selected.</OMW_MulletOver_DebugReasonNoEligibleHair>
   <OMW_MulletOver_DebugReasonJobFailed>The haircut job could not be started.</OMW_MulletOver_DebugReasonJobFailed>

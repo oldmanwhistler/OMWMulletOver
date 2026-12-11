@@ -36,6 +36,7 @@
   <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver grave</OMW_MulletOver_DebugMulletOverMajorAction>
   <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver extremo</OMW_MulletOver_DebugMulletOverExtremeAction>
   <OMW_MulletOver_DebugReasonNoStylingStation>No hay ninguna estación de peinado ni alternativa de mobiliario compatible disponible.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonBaldOnly>Este peón tiene activo el gen Hair_BaldOnly.</OMW_MulletOver_DebugReasonBaldOnly>
   <OMW_MulletOver_DebugReasonNoReachableStation>No hay ninguna estación de peinado accesible y reservable ni alternativa de mobiliario compatible disponible.</OMW_MulletOver_DebugReasonNoReachableStation>
   <OMW_MulletOver_DebugReasonNoEligibleHair>No se pudo seleccionar ningún peinado válido.</OMW_MulletOver_DebugReasonNoEligibleHair>
   <OMW_MulletOver_DebugReasonJobFailed>No se pudo iniciar el trabajo de corte de pelo.</OMW_MulletOver_DebugReasonJobFailed>

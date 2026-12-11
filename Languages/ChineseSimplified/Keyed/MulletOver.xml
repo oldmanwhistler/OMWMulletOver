@@ -36,6 +36,7 @@
   <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver 中度</OMW_MulletOver_DebugMulletOverMajorAction>
   <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver 极度</OMW_MulletOver_DebugMulletOverExtremeAction>
   <OMW_MulletOver_DebugReasonNoStylingStation>没有可用的造型台或受支持的替代家具。</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonBaldOnly>该殖民者拥有生效中的 Hair_BaldOnly 基因。</OMW_MulletOver_DebugReasonBaldOnly>
   <OMW_MulletOver_DebugReasonNoReachableStation>没有可到达且可预订的造型台或受支持的替代家具。</OMW_MulletOver_DebugReasonNoReachableStation>
   <OMW_MulletOver_DebugReasonNoEligibleHair>无法选择符合条件的发型。</OMW_MulletOver_DebugReasonNoEligibleHair>
   <OMW_MulletOver_DebugReasonJobFailed>无法开始理发工作。</OMW_MulletOver_DebugReasonJobFailed>

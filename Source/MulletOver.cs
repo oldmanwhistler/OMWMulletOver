@@ -873,9 +873,20 @@ namespace OMWMulletOver
             return stations;
         }
 
+        private static bool HasActiveBaldOnlyGene(Pawn pawn)
+        {
+            GeneDef baldOnly = DefDatabase<GeneDef>.GetNamedSilentFail("Hair_BaldOnly");
+            return baldOnly != null && pawn.genes?.GetGene(baldOnly)?.Active == true;
+        }
+
         public static bool TryReplaceBreak(Pawn pawn, MentalBreakDef breakDef)
         {
             if (pawn?.Map == null || breakDef == null || !ModsConfig.IdeologyActive || OMWMulletOverMod.Settings == null) return false;
+            if (HasActiveBaldOnlyGene(pawn))
+            {
+                LogCheck(pawn, breakDef, OMWMulletOverMod.Settings.ChanceFor(breakDef), false, "active Hair_BaldOnly gene");
+                return false;
+            }
             int freeColonists = pawn.Map.mapPawns.FreeColonistsSpawned.Count;
             float chance = freeColonists <= OMWMulletOverMod.Settings.hairMinimum
                 ? 100f
@@ -916,6 +927,11 @@ namespace OMWMulletOver
         private static bool TryBeginHaircut(Pawn pawn, MulletOverIntensity intensity, List<Building> stations, out string reason)
         {
             reason = "OMW_MulletOver_DebugReasonNoStylingStation".Translate().ToString();
+            if (HasActiveBaldOnlyGene(pawn))
+            {
+                reason = "OMW_MulletOver_DebugReasonBaldOnly".Translate().ToString();
+                return false;
+            }
             if (stations.NullOrEmpty()) return false;
             Thing station = GenClosest.ClosestThing_Global_Reachable(pawn.Position, pawn.Map, stations,
                 PathEndMode.InteractionCell, TraverseParms.For(pawn), 9999f,

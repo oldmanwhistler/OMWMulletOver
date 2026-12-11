@@ -36,6 +36,7 @@
   <OMW_MulletOver_DebugMulletOverMajorAction>MulletOver majeur</OMW_MulletOver_DebugMulletOverMajorAction>
   <OMW_MulletOver_DebugMulletOverExtremeAction>MulletOver extrême</OMW_MulletOver_DebugMulletOverExtremeAction>
   <OMW_MulletOver_DebugReasonNoStylingStation>Aucune station de coiffure ni solution d’ameublement compatible n’est disponible.</OMW_MulletOver_DebugReasonNoStylingStation>
+  <OMW_MulletOver_DebugReasonBaldOnly>Ce pion possède le gène Hair_BaldOnly actif.</OMW_MulletOver_DebugReasonBaldOnly>
   <OMW_MulletOver_DebugReasonNoReachableStation>Aucune station de coiffure accessible et réservable, ni solution d’ameublement compatible, n’est disponible.</OMW_MulletOver_DebugReasonNoReachableStation>
   <OMW_MulletOver_DebugReasonNoEligibleHair>Aucune coiffure admissible n’a pu être sélectionnée.</OMW_MulletOver_DebugReasonNoEligibleHair>
   <OMW_MulletOver_DebugReasonJobFailed>Impossible de démarrer le travail de coupe de cheveux.</OMW_MulletOver_DebugReasonJobFailed>
