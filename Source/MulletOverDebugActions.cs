@@ -213,12 +213,7 @@ namespace OMWMulletOver
         private static void SpawnDyeStockpile(Map map, CellRect area)
         {
             MakeRestrictedStockpile(map, area, ThingDefOf.Dye);
-            foreach (IntVec3 cell in area)
-            {
-                Thing dye = ThingMaker.MakeThing(ThingDefOf.Dye);
-                dye.stackCount = dye.def.stackLimit;
-                GenSpawn.Spawn(dye, cell, map, WipeMode.Vanish);
-            }
+            SpawnFullDyeStacks(map, area.ToList());
         }
 
         private static void SpawnFoodStockpile(Map map, CellRect area)
@@ -336,7 +331,12 @@ namespace OMWMulletOver
             {
                 Thing dye = ThingMaker.MakeThing(ThingDefOf.Dye);
                 dye.stackCount = dye.def.stackLimit;
-                GenSpawn.Spawn(dye, cell, map, WipeMode.Vanish);
+                if (GenSpawn.Spawn(dye, cell, map, WipeMode.Vanish) == null
+                    && !GenPlace.TryPlaceThing(dye, cell, map, ThingPlaceMode.Near, extraValidator: candidate => cells.Contains(candidate)))
+                {
+                    Log.Warning("[OMW] Could not place a dye stack for the breakdown debug setup at " + cell + ".");
+                    if (!dye.Spawned && !dye.Destroyed) dye.Destroy();
+                }
             }
         }
 
