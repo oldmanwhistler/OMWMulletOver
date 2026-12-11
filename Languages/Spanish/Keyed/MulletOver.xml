@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>Resiste a la tintura</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>Depuración</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>La probabilidad de que un colapso mental concreto provoque un corte de pelo en su lugar. La probabilidad solo se comprueba justo antes de que empiece el colapso mental y únicamente si hay una estación de peinado (o equivalente) disponible en el mapa. Si no sale, o no hay una estación adecuada, el colapso mental normal sigue adelante. Configura los peinados que formarán parte de la selección para cada intensidad de colapso mental.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>Mínimo de colonos</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>Si el mapa tiene este número o menos de colonos libres, los colapsos admisibles se sustituirán por un corte de pelo con un 100 % de probabilidad. No se cuentan esclavos ni prisioneros.</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>Carga una colonia y selecciona un mapa para mostrar los colapsos que superan BreakCanOccur en un colono adulto generado.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>Restablecer valores predeterminados</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>Exportar a XML</OMW_MulletOver_ExportXml>

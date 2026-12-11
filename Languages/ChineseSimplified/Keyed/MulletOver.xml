@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>染发到底</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>调试</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>特定精神崩溃改为触发理发的概率。只有在精神崩溃即将真正开始，且地图上有造型台（或等效设施）时才会检定此概率。若检定失败或没有合适的设施，则照常发生精神崩溃。请为每种精神崩溃强度配置可加入鱼尾头发型池的发型。</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>发型最低人数</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>如果地图上的自由殖民者人数不超过此值，符合条件的精神崩溃尝试将有 100% 概率改为理发。奴隶和囚犯不计入人数。</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>载入一个殖民地并选择地图，以显示对生成的成年殖民者通过 BreakCanOccur 检查的精神崩溃。</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>恢复默认设置</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>导出为 XML</OMW_MulletOver_ExportXml>

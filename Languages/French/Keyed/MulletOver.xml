@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>Teinture sans concession</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>Débogage</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>La probabilité qu’une crise mentale précise déclenche une coupe de cheveux à la place. Elle n’est vérifiée qu’au moment où la crise mentale est sur le point de commencer, et uniquement si une station de coiffure (ou un équivalent) est disponible sur la carte. Si le tirage échoue ou qu’aucune station adaptée n’est disponible, la crise mentale normale se poursuit. Configurez les coiffures incluses dans la sélection pour chaque niveau d’intensité de crise mentale.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>Seuil de coiffure</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>Si la carte compte ce nombre de colons libres ou moins, les crises mentales admissibles sont remplacées par une coupe avec une probabilité de 100 %. Les esclaves et les prisonniers ne sont pas comptés.</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>Chargez une colonie et sélectionnez une carte pour afficher les crises qui satisfont BreakCanOccur sur un colon adulte généré.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>Rétablir les valeurs par défaut</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>Exporter en XML</OMW_MulletOver_ExportXml>

@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>Стойкое окрашивание</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>Отладка</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>Вероятность того, что вместо конкретного психического срыва начнется стрижка. Проверка вероятности выполняется только непосредственно перед началом срыва и только если на карте доступна парикмахерская станция (или аналогичное оборудование). Если проверка не пройдена или подходящей станции нет, происходит обычный психический срыв. Настройте прически, входящие в пул стрижек для каждого уровня интенсивности срыва.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>Минимум колонистов</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>Если на карте не больше указанного числа свободных колонистов, вероятность замены подходящего психического срыва стрижкой составит 100%. Рабы и заключенные не учитываются.</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>Загрузите колонию и выберите карту, чтобы увидеть срывы, для которых BreakCanOccur возвращает успех у созданного взрослого колониста.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>Сбросить настройки</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>Экспортировать в XML</OMW_MulletOver_ExportXml>

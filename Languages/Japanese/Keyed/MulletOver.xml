@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>染めにこだわる</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>デバッグ</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>特定の精神崩壊が発生する代わりに、散髪が始まる確率です。確率判定は精神崩壊が実際に始まる直前にのみ行われ、マップ上でスタイリング台（または同等の設備）が利用可能な場合に限られます。判定に失敗した場合、または適切な設備がない場合は、通常どおり精神崩壊が発生します。精神崩壊の強度ごとに、マレット候補に含める髪型を設定してください。</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>髪型変更の最低人数</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>マップ上の自由な入植者がこの人数以下の場合、条件を満たした精神崩壊は100%の確率で散髪に置き換わります。奴隷と囚人は人数に含みません。</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>コロニーを読み込み、マップを選択すると、生成された成人入植者で BreakCanOccur を通過する精神崩壊が表示されます。</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>初期設定に戻す</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>XMLにエクスポート</OMW_MulletOver_ExportXml>

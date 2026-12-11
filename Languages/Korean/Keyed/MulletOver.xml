@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>염색은 끝까지</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>디버그</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>특정 정신적 붕괴가 대신 이발로 이어질 확률입니다. 실제 정신적 붕괴가 시작되기 직전이며 지도에 스타일링 스테이션(또는 이에 준하는 시설)이 있을 때만 확률을 판정합니다. 판정에 실패하거나 적절한 시설이 없으면 일반적인 정신적 붕괴가 진행됩니다. 각 정신적 붕괴 강도별 멀릿 풀에 포함할 헤어스타일을 설정하세요.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>최소 헤어스타일 인원</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>지도에 자유 정착민이 이 수 이하로 있으면 조건에 맞는 정신적 붕괴가 100% 확률로 이발로 대체됩니다. 노예와 죄수는 인원수에 포함되지 않습니다.</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>정착지를 불러오고 지도를 선택하면, 생성된 성인 정착민을 대상으로 BreakCanOccur를 통과하는 붕괴를 표시합니다.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>기본값으로 초기화</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>XML로 내보내기</OMW_MulletOver_ExportXml>

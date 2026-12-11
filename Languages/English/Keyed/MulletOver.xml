@@ -7,6 +7,8 @@
   <OMW_MulletOver_DyeHard>Dye Hard</OMW_MulletOver_DyeHard>
   <OMW_MulletOver_Debug>Debug</OMW_MulletOver_Debug>
   <OMW_MulletOver_ChanceDescription>The chance that a specific mental break will trigger a haircut instead. The chance is checked only when the actual mental break is about to start, and only when a styling station (or equivalent) is available on map. If the roll fails, or no suitable station is available, the normal mental break proceeds. Configure hair styles to be part of the mullet pool for each mental break intensity.</OMW_MulletOver_ChanceDescription>
+  <OMW_MulletOver_HairMinimum>Hair minimum</OMW_MulletOver_HairMinimum>
+  <OMW_MulletOver_HairMinimumDescription>If the map has this many or fewer free colonists, eligible mental break attempts have a 100% chance to be replaced by a haircut. Slaves and prisoners are not counted.</OMW_MulletOver_HairMinimumDescription>
   <OMW_MulletOver_BreakFilterNeedsMap>Load a colony and select a map to show breaks that pass BreakCanOccur on a generated adult colonist.</OMW_MulletOver_BreakFilterNeedsMap>
   <OMW_MulletOver_Reset>Reset to defaults</OMW_MulletOver_Reset>
   <OMW_MulletOver_ExportXml>Export to XML</OMW_MulletOver_ExportXml>
