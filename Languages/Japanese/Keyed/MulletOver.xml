@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>無効</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>デバッグログを有効化</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>Mullet Over の各判定、設定された確率、結果、および理由を記録します。</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>セーブデータからModを削除する準備として、Mullet Overの仕事と精神崩壊を解除し、散髪が発生する確率をすべて無効にします。</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>Mod の削除準備</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>「Mullet Over」を安全に削除できます</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN}は散髪に向かっています。</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>散髪を開始できませんでした: {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>このデバッグ操作には読み込み済みのマップが必要です。</OMW_MulletOver_DebugSetupNoMap>

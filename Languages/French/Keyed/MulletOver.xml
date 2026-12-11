@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>Désactivé</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>Activer les journaux de débogage</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>Consigner chaque vérification de Mullet Over, son pourcentage configuré, le résultat et la raison.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>Cette action efface les travaux et crises mentales de Mullet Over et désactive toutes les chances de coupe afin de préparer la sauvegarde à la suppression du mod.</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>Préparer la suppression du mod</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>Vous pouvez supprimer « Mullet Over » en toute sécurité</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN} va se faire couper les cheveux.</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>Impossible de commencer la coupe de cheveux : {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>Cette action de débogage nécessite une carte chargée.</OMW_MulletOver_DebugSetupNoMap>

@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>Disabled</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>Enable debug logging</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>Log each Mullet Over check, its configured percentage, the result, and the reason.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>This clears Mullet Over jobs and mental breaks and disables all haircut chances to prepare a save for mod removal.</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>Prepare for mod removal</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>It is safe to remove "Mullet Over"</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN} is heading for a haircut.</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>Could not start the haircut: {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>This debug action requires a loaded map.</OMW_MulletOver_DebugSetupNoMap>

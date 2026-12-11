@@ -219,9 +219,29 @@ namespace OMWMulletOver
             Widgets.BeginScrollView(scrollRect, ref scroll, view);
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(view);
+            listing.Label("OMW_MulletOver_HairMinimumDescription".Translate());
+            Rect hairMinimumRow = listing.GetRect(32f);
+            Widgets.Label(
+                new Rect(hairMinimumRow.x, hairMinimumRow.y, hairMinimumRow.width * 0.55f, hairMinimumRow.height),
+                "OMW_MulletOver_HairMinimum".Translate());
+            Rect hairMinimumButton = new Rect(hairMinimumRow.x + hairMinimumRow.width * 0.56f, hairMinimumRow.y,
+                hairMinimumRow.width * 0.44f, hairMinimumRow.height);
+            if (Widgets.ButtonText(hairMinimumButton, Settings.hairMinimum.ToString()))
+            {
+                List<FloatMenuOption> options = MulletOverSettings.HairMinimumOptions
+                    .Select(value => new FloatMenuOption(value.ToString(), () => Settings.hairMinimum = value))
+                    .ToList();
+                Find.WindowStack.Add(new FloatMenu(options));
+            }
+
+            listing.Gap(8f);
+            listing.GapLine();
+            listing.Gap(8f);
             listing.Label("OMW_MulletOver_ChanceDescription".Translate());
+
             if (Find.CurrentMap == null)
                 listing.Label("OMW_MulletOver_BreakFilterNeedsMap".Translate());
+
             listing.Gap(8f);
             foreach (MentalBreakIntensity intensity in new[] { MentalBreakIntensity.Minor, MentalBreakIntensity.Major, MentalBreakIntensity.Extreme })
             {
@@ -725,6 +745,35 @@ namespace OMWMulletOver
         {
             Widgets.CheckboxLabeled(new Rect(rect.x, rect.y, rect.width, 30f), "OMW_MulletOver_DebugLogging".Translate(), ref Settings.debugLogging);
             Widgets.Label(new Rect(rect.x, rect.y + 36f, rect.width, 60f), "OMW_MulletOver_DebugDescription".Translate());
+            if (Prefs.DevMode)
+                Widgets.Label(new Rect(rect.x, rect.y + 104f, rect.width, 50f), "OMW_MulletOver_PrepareForRemovalDescription".Translate());
+            if (Prefs.DevMode && Widgets.ButtonText(new Rect(rect.x, rect.y + 158f, Mathf.Min(320f, rect.width), 34f),
+                "OMW_MulletOver_PrepareForRemoval".Translate()))
+            {
+                PrepareForModRemoval();
+            }
+        }
+
+        private static void PrepareForModRemoval()
+        {
+            Settings.hairMinimum = 0;
+            Settings.breakChances.Clear();
+            foreach (MentalBreakDef def in DefDatabase<MentalBreakDef>.AllDefsListForReading)
+                Settings.breakChances[def.defName] = 0f;
+
+            Map map = Find.CurrentMap;
+            if (map != null)
+            {
+                foreach (Pawn pawn in map.mapPawns.AllPawnsSpawned.ToList())
+                {
+                    if (pawn.CurJob?.def == MulletOverJobDefOf.Mullet_Over)
+                        pawn.jobs.EndCurrentJob(JobCondition.InterruptForced, startNewJob: false);
+                    if (pawn.MentalState?.def == MulletOverDefOf.Mullet_Over)
+                        pawn.MentalState.RecoverFromState();
+                }
+            }
+
+            Find.WindowStack.Add(new Dialog_MessageBox("OMW_MulletOver_RemovalReady".Translate(), "OK".Translate(), () => { }));
         }
     }
 
@@ -827,7 +876,10 @@ namespace OMWMulletOver
         public static bool TryReplaceBreak(Pawn pawn, MentalBreakDef breakDef)
         {
             if (pawn?.Map == null || breakDef == null || !ModsConfig.IdeologyActive || OMWMulletOverMod.Settings == null) return false;
-            float chance = OMWMulletOverMod.Settings.ChanceFor(breakDef);
+            int freeColonists = pawn.Map.mapPawns.FreeColonistsSpawned.Count;
+            float chance = freeColonists <= OMWMulletOverMod.Settings.hairMinimum
+                ? 100f
+                : OMWMulletOverMod.Settings.ChanceFor(breakDef);
             List<Building> stations = StylingStationsOn(pawn.Map);
             if (stations.NullOrEmpty())
             {

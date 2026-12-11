@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>已禁用</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>启用调试日志</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>记录每次 Mullet Over 检查、配置的概率、结果及原因。</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>此操作会清除 Mullet Over 工作和精神崩溃，并禁用所有理发概率，为移除模组做好存档准备。</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>为移除模组做准备</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>现在可以安全移除“Mullet Over”</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN}正前去理发。</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>无法开始理发：{0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>此调试操作需要先载入地图。</OMW_MulletOver_DebugSetupNoMap>

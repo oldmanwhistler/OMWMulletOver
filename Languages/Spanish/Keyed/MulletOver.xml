@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>Desactivado</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>Activar registro de depuración</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>Registra cada comprobación de Mullet Over, su porcentaje configurado, el resultado y el motivo.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>Esto eliminará los trabajos y colapsos mentales de Mullet Over y desactivará todas las probabilidades de corte para preparar la partida antes de quitar el mod.</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>Preparar la eliminación del mod</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>Es seguro eliminar «Mullet Over»</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN} va a cortarse el pelo.</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>No se pudo iniciar el corte de pelo: {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>Esta acción de depuración requiere un mapa cargado.</OMW_MulletOver_DebugSetupNoMap>

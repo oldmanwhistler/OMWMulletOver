@@ -20,6 +20,9 @@
   <OMW_MulletOver_Disabled>Отключено</OMW_MulletOver_Disabled>
   <OMW_MulletOver_DebugLogging>Включить журнал отладки</OMW_MulletOver_DebugLogging>
   <OMW_MulletOver_DebugDescription>Записывать каждую проверку Mullet Over, заданный процент, результат и причину.</OMW_MulletOver_DebugDescription>
+  <OMW_MulletOver_PrepareForRemovalDescription>Это действие завершит задания и психические срывы Mullet Over и отключит все шансы стрижки, подготовив сохранение к удалению мода.</OMW_MulletOver_PrepareForRemovalDescription>
+  <OMW_MulletOver_PrepareForRemoval>Подготовить мод к удалению</OMW_MulletOver_PrepareForRemoval>
+  <OMW_MulletOver_RemovalReady>Теперь «Mullet Over» можно безопасно удалить</OMW_MulletOver_RemovalReady>
   <OMW_MulletOver_DebugStarted>{PAWN} направляется на стрижку.</OMW_MulletOver_DebugStarted>
   <OMW_MulletOver_DebugFailed>Не удалось начать стрижку: {0}</OMW_MulletOver_DebugFailed>
   <OMW_MulletOver_DebugSetupNoMap>Для этого действия отладки нужна загруженная карта.</OMW_MulletOver_DebugSetupNoMap>

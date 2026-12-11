@@ -11,6 +11,7 @@ namespace OMWMulletOver
         public Dictionary<string, float> breakChances = new Dictionary<string, float>();
         public Dictionary<string, MulletOverIntensity> hairIntensities = new Dictionary<string, MulletOverIntensity>();
         public Dictionary<string, bool> hairColorDisabled = new Dictionary<string, bool>();
+        public int hairMinimum = 1;
         public bool debugLogging;
 
         public override void ExposeData()
@@ -19,14 +20,18 @@ namespace OMWMulletOver
             Scribe_Collections.Look(ref breakChances, "breakChances", LookMode.Value, LookMode.Value);
             Scribe_Collections.Look(ref hairIntensities, "hairIntensities", LookMode.Value, LookMode.Value);
             Scribe_Collections.Look(ref hairColorDisabled, "hairColorDisabled", LookMode.Value, LookMode.Value);
+            Scribe_Values.Look(ref hairMinimum, "hairMinimum", 1);
             Scribe_Values.Look(ref debugLogging, "debugLogging", false);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 breakChances ??= new Dictionary<string, float>();
                 hairIntensities ??= new Dictionary<string, MulletOverIntensity>();
                 hairColorDisabled ??= new Dictionary<string, bool>();
+                if (!HairMinimumOptions.Contains(hairMinimum)) hairMinimum = 1;
             }
         }
+
+        public static readonly int[] HairMinimumOptions = { 0, 1, 2, 3, 4, 5, 7, 10, 12, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120 };
 
         public float ChanceFor(MentalBreakDef def)
         {

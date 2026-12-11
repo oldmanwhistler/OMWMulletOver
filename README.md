@@ -22,6 +22,10 @@
 
 [Full documentation for mod settings](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/ModSettings.md)
 
+### Mod Setting: Hair Minimum
+
+Configure a minimum colony size where if you are less than or equal to this size then all mental breaks will become haircuts. Useful for solo runs, caravans, etc.
+
 ### Mod Setting: Mental Break
 
 Each mental break has a configurable chance from 0% to 100% for a pawn to avoid the mental break by giving themselves a hair cut.
@@ -45,6 +49,10 @@ Choose which random hair colours are allowed.
 ### Mod Setting: Perm-uation
 
 Play with randomizing hair styles for different mental break intensities. Visualize what you have configured.
+
+### Mod Setting: Prepare for Mod Removal
+
+A button that will stop all jobs/mental breaks and set the chances of haircut to 0 so you can safely save and remove the mod.
 
 ## Inspiration
 
@@ -70,8 +78,9 @@ BetMGM's "mullet over" ad campaign.
 
 ## Technical Details
 
-- Safe to add to save. Safe to remove from a save when there aren't any pawns giving themself a "MulletOver" haircut.
-- Tested with [FIXME mods](FIXME).
+- Safe to add to save.
+- Use the "Prepare for mod removal" button before removing so no pawns are saved during a job/mental break.
+- Tested with [656 mods](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/tests/Modlist.md).
 
 ### Patches
 
@@ -79,7 +88,7 @@ BetMGM's "mullet over" ad campaign.
 
 ### Compatibility
 
-Works with Vanilla Traits Expanded, Dubs Break Mod, SF Grim Reality, Therapy, Progression Therapy, Configurable Mental Breaks, Chill the Fork Out, No Slave Mental Breaks, Mood and Mental Breaks.
+Works with Vanilla Traits Expanded, Dubs Break Mod, SF Grim Reality, Therapy, Progression Therapy, Configurable Mental Breaks, Chill the Fork Out, No Slave Mental Breaks, Mood, Mental Breaks and many more.
 
 [Update-to-date compatibility list.](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/Compatibility.md)
 
