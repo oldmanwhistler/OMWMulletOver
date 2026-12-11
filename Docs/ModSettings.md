@@ -1,5 +1,13 @@
 # Mod Settings
 
+## Mod Setting: Hair Minimum
+
+Configure a minimum colony size where if you are less than or equal to this size then all mental breaks will become haircuts. Useful for solo runs, caravans, etc.
+
+You still need some kind of styling station to do the hair cut.
+
+![Hair Minimum](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/settings/1_hair_minimum.png)
+
 ## Mod Setting: Mental Break
 
 Each mental break has a configurable chance from 0% to 100% for a pawn to avoid the mental break by giving themselves a hair cut.
@@ -69,3 +77,11 @@ Play with randomizing hair styles for different mental break intensities. Visual
 ![Extreme 2](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/settings/5_3_permutation_extreme_2.png)
 
 ![Extreme 3](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/settings/5_3_permutation_extreme_3.png)
+
+## Mod Setting: Prepare for mod removal
+
+The debug menu has a "Prepare for mod removal" button that will stop all jobs/mental breaks from the mod as well as setting the chances for any future hair cuts to zero.
+
+After clicking this it is safe to save your game and then remove the "[OMW] Mullet Over" mod.
+
+![Removal](https://raw.githubusercontent.com/oldmanwhistler/OMWMulletOver/refs/heads/main/Docs/images/settings/6_mod_removal.png)
