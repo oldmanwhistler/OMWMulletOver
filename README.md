@@ -104,7 +104,7 @@ Works with Vanilla Traits Expanded, Dubs Break Mod, SF Grim Reality, Therapy, Pr
 ## Links
 
 - [Changelog](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/CHANGELOG.md)
-- [Steam](FIXME)
+- [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3856536292)
 - [GitHub](https://github.com/oldmanwhistler/OMWMulletOver)
 - [AI Disclosure](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/Docs/AI.md)
 - [MIT License](https://github.com/oldmanwhistler/OMWMulletOver/blob/main/LICENSE)
